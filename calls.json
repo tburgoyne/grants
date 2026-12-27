@@ -1238,8 +1238,8 @@
    "hidden": []
   },
   "rosetrees": {
-   "state": "failed",
-   "message": "redirected to another website",
+   "state": "none",
+   "message": "23 pages read, 0 not available",
    "last_ok": "2026-12-27",
    "found": [],
    "calls": [],
@@ -1365,7 +1365,7 @@
   },
   "wellcome": {
    "state": "none",
-   "message": "40 pages read, 0 not available",
+   "message": "80 pages read, 0 not available",
    "last_ok": "2026-12-27",
    "found": [],
    "calls": [],
@@ -1453,16 +1453,6 @@
      "several": false,
      "amount": "Up to € 10 million",
      "seen": "2026-12-27"
-    },
-    {
-     "call": "Timeframe Proof of Concept Grant 2027 Ethics review",
-     "link": "https://erc.europa.eu/timeframe-proof-concept-grant-2027-ethics-review",
-     "opens": "",
-     "deadline": "2027-06-10",
-     "rolling": false,
-     "several": true,
-     "amount": "",
-     "seen": "2026-12-27"
     }
    ],
    "calls": [
@@ -1494,16 +1484,6 @@
      "rolling": false,
      "several": false,
      "amount": "Up to € 10 million",
-     "seen": "2026-12-27"
-    },
-    {
-     "call": "Timeframe Proof of Concept Grant 2027 Ethics review",
-     "link": "https://erc.europa.eu/timeframe-proof-concept-grant-2027-ethics-review",
-     "opens": "",
-     "deadline": "2027-06-10",
-     "rolling": false,
-     "several": true,
-     "amount": "",
      "seen": "2026-12-27"
     },
     {
