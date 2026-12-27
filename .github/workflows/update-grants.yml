@@ -1,0 +1,57 @@
+name: Update grant calls
+
+on:
+  schedule:
+    - cron: "17 5 * * *"      # every day at 05:17 UTC
+  workflow_dispatch:           # adds a "Run workflow" button
+  push:
+    paths:
+      - "grants/manual.csv"
+      - "grants/sources.json"
+      - "grants/update_grants.py"
+
+permissions:
+  contents: write              # save the updated page
+  pages: write                 # ask GitHub Pages to republish
+
+concurrency:
+  group: update-grants
+
+jobs:
+  update:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.34.2 beautifulsoup4==4.15.0
+
+      - name: Check funder websites
+        run: python grants/update_grants.py
+
+      - name: Save the updated page
+        id: save
+        if: ${{ !cancelled() }}
+        run: |
+          git add grants/index.html grants/calls.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update grant calls"
+          git pull --rebase
+          git push
+          echo "changed=yes" >> "$GITHUB_OUTPUT"
+
+      - name: Republish the website
+        if: ${{ !cancelled() && steps.save.outputs.changed == 'yes' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" \
+            || echo "::notice::Could not request a Pages rebuild. If the live page does not update, see grants/README.md."
