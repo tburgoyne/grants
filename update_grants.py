@@ -3,7 +3,7 @@
 
 Reads   sources.json (where to look), manual.csv (your own entries and
         corrections) and calls.json (results of the previous run).
-Writes  calls.json and index.html.
+Writes  calls.json, index.html and checked-pages.json (what it looked at).
 
 A date is only used when the page labels it as an opening date or a deadline.
 Anything unclear is shown as "To confirm" rather than guessed.
@@ -41,7 +41,7 @@ OPEN = r"opening dates?|open dates?|opens\b|applications? open|open(?:ing)? (?:o
 OTHER = r"publication date|interviews?|short-?list\w*|decisions?|outcomes?|notification|start date|awards? start|webinars?|panel meet\w*"
 LABEL = re.compile(rf"(?P<close>{CLOSE})|(?P<open>{OPEN})|(?P<other>{OTHER})", re.I)
 ROLLING = re.compile(r"closing date:?\s*(?:open\s*[-–—]?\s*)?\(?no (?:closing|fixed|set) (?:date|deadline)", re.I)
-MONEY = r"£\s?\d[\d,]*(?:\.\d+)?(?:\s?(?:million|billion|m|bn|k)\b)?"
+MONEY = r"[£€]\s?\d+(?:,\d{3})*(?:\.\d+)?(?:\s?(?:million|billion|m|bn|k)\b)?"
 GRANTISH = re.compile(r"\bgrants?\b|fellowship|studentship|funding (?:call|opportunit|round|scheme|award)|"
                       r"research (?:award|call|funding|project)|call for|\bprizes?\b|\bph\.?d\b", re.I)
 
@@ -68,8 +68,13 @@ def labelled_dates(text):
     found = {"close": set(), "open": set()}
     labels = list(LABEL.finditer(text))
     for i, m in enumerate(labels):
-        if m.lastgroup == "other" or m["other"]:
+        if m["other"]:
             continue
+        if i:   # "Opening date Deadline 1 May ...": column titles, so the date's meaning is unclear
+            before = labels[i - 1]
+            kind = lambda x: "close" if x["close"] else "open" if x["open"] else "other"
+            if kind(before) != kind(m) and not text[before.end():m.start()].strip(" |/-:"):
+                continue
         end = labels[i + 1].start() if i + 1 < len(labels) else len(text)
         chunk = re.split(r"[.!?]\s+(?=[A-Z])", text[m.end():min(end, m.end() + 90)])[0]
         d = DATE.search(chunk)
@@ -166,9 +171,55 @@ class Site:
                     raise
 
 
+    def sitemap(self, start):
+        """Page addresses from the site's own sitemap, if it publishes one."""
+        parts = urlsplit(start)
+        todo = list(self.robots.site_maps() or [f"{parts.scheme}://{parts.netloc}/sitemap.xml"])
+        found, read = [], 0
+        while todo and read < 10:
+            url = todo.pop(0)
+            if host(url) != self.host or not self.robots.can_fetch(AGENT, url):
+                continue
+            read += 1
+            try:
+                time.sleep(max(0, self.last + self.delay - time.monotonic()))
+                self.last = time.monotonic()
+                with self.http.get(url, timeout=30, stream=True, headers={"Accept": "*/*"}) as r:
+                    r.raise_for_status()
+                    body = b""
+                    for part in r.iter_content(65536):
+                        body += part
+                        if len(body) > MAX_BYTES:
+                            break
+            except requests.RequestException:
+                continue
+            text = body.decode("utf-8", "replace")
+            locs = [html.unescape(x.strip()) for x in re.findall(r"<loc>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</loc>", text, re.S)]
+            if "<sitemapindex" in text:
+                todo += sorted(locs, key=lambda u: not re.search(r"page|grant|fund|research|award", u, re.I))
+            else:
+                found += locs
+        return found
+
+
 def clean(soup):
     for tag in soup(["script", "style", "noscript", "template", "form"]):
         tag.decompose()
+    for table in soup.find_all("table"):      # repeat each column's title beside its values
+        rows = [tr.find_all(["th", "td"]) for tr in table.find_all("tr")]
+        rows = [x for x in rows if x]
+        if len(rows) < 2 or len(rows[0]) < 2:
+            continue
+        titles = [tidy(c.get_text(" ")) for c in rows[0]]
+        if DATE.search(" ".join(titles)) or not any(LABEL.search(t) for t in titles):
+            continue
+        for cells in rows[1:]:
+            if len(cells) == len(titles):
+                for title, cell in zip(titles, cells):
+                    cell.insert(0, f"{title}: ")
+                    cell.append(" . ")
+        for cell in rows[0]:
+            cell.clear()
     return soup
 
 
@@ -223,17 +274,35 @@ def crawl_listing(cfg, delay):
 GOOD = [(r"funding[- ]opportunit|open[- ]calls?|current[- ]calls?|grant[- ]rounds?", 6),
         (r"\bgrants?\b|fellowship|studentship|research[- ]funding|apply[- ]for", 4),
         (r"for[- ]researchers|researchers|funding|awards?", 2), (r"research", 1)]
-BAD = re.compile(r"fundrais|donat|event|/news|blog|shop|volunteer|legac|privacy|cookie|login|sign-?in|"
-                 r"vacanc|jobs?\b|careers?\b|press|stories|past-|previous|awarded|mailto:|tel:|"
+BAD = re.compile(r"fundrais|donat|\bevents?\b|/news|blog|\bshop\b|volunteer|legac|privacy|cookie|login|sign-?in|"
+                 r"vacanc|jobs?\b|careers\b|\bpress\b|stories|past-|previous|awarded|mailto:|tel:|"
                  r"\.(?:pdf|docx?|xlsx?|jpe?g|png|zip)$", re.I)
+
+
+def worth(words):
+    """How promising a link looks. Pages about earlier years count for less."""
+    score = sum(w for p, w in GOOD if re.search(p, words, re.I))
+    years = [int(y) for y in re.findall(r"\b(20\d\d)\b", words)]
+    return score - 5 * bool(years and max(years) < TODAY.year - 1)
+
+
+def unread(text):
+    """The first phrase that mentions a deadline, to help tune the script."""
+    m = re.search(CLOSE, text, re.I)
+    return text[max(0, m.start() - 40):m.end() + 100] if m else ""
 
 
 def crawl_site(cfg, delay):
     """Search a site for grant pages, most promising links first."""
     site = Site(cfg["start"][0], delay)
-    queue, queued, calls, errors, pages, n = [], set(), {}, [], 0, 0
+    queue, queued, calls, errors, pages, n, log = [], set(), {}, [], 0, 0, []
     for u in cfg["start"]:
         heapq.heappush(queue, (-9, n, 0, u)); queued.add(u); n += 1
+    for u in site.sitemap(cfg["start"][0]):
+        path = urlsplit(u).path
+        if u not in queued and host(u) == site.host and u.startswith("http") and not BAD.search(path) and worth(path) >= 4:
+            queued.add(u); n += 1
+            heapq.heappush(queue, (-worth(path), n, 1, u))
     while queue and pages < cfg["max_pages"]:
         _, _, depth, url = heapq.heappop(queue)
         if url in calls:
@@ -242,9 +311,11 @@ def crawl_site(cfg, delay):
             final, soup = site.get(url)
         except Exception as err:
             errors.append(err)
+            log.append({"url": url, "error": str(err)[:150]})
             continue
         pages += 1
         clean(soup)
+        n_links = len(soup.find_all("a", href=True))
         for name, link, text in cards(soup, final):
             if host(link) == site.host and GRANTISH.search(f"{name} {link} {text}"):
                 call = read_call(name, link, text)
@@ -256,9 +327,9 @@ def crawl_site(cfg, delay):
                 words = f"{urlsplit(link).path} {tidy(a.get_text(' '))}"
                 if link in queued or host(link) != site.host or not link.startswith("http") or BAD.search(words):
                     continue
-                score = sum(w for p, w in GOOD if re.search(p, words, re.I))
+                score = worth(words)
                 nextish = re.match(r"next\b", tidy(a.get_text(" ")), re.I)
-                if score or nextish:
+                if score > 0 or nextish:
                     queued.add(link); n += 1
                     heapq.heappush(queue, (-(score + 3 * bool(nextish)), n, depth + (not nextish), link))
         for tag in soup(["nav", "footer", "header", "aside"]):
@@ -267,21 +338,23 @@ def crawl_site(cfg, delay):
         h1 = soup.find("h1")
         main = soup.find("main") or soup.body or soup
         name = tidy(h1.get_text(" ")) if h1 else ""
+        text = tidy(main.get_text(" "))
+        log.append({"url": final, "title": name[:100], "links": n_links, "deadline_text": unread(text)})
         if name and final not in calls and GRANTISH.search(f"{name} {urlsplit(final).path}"):
             # A page that lists several linked calls is a listing, not a call.
             linked = [1 for _, l, t in cards(main, final) if read_call("x", l, t)]
             if not linked:
-                call = read_call(name, final, tidy(main.get_text(" ")))
+                call = read_call(name, final, text)
                 if call:
                     calls[final] = call
     if not pages:
         raise errors[0]
-    return list(calls.values()), pages, len(errors)
+    return list(calls.values()), pages, len(errors), log
 
 
 def check(cfg):
     """Visit every source. Returns {funder id: (calls, complete, message)} or an Exception."""
-    delay, results = cfg["delay_seconds"], {}
+    delay, results, logs = cfg["delay_seconds"], {}, {}
     with ThreadPoolExecutor(8) as pool:
         lists = {k: pool.submit(crawl_listing, v, delay) for k, v in cfg["listings"].items()}
         sites = {f["id"]: pool.submit(crawl_site, f, delay) for f in cfg["funders"] if "start" in f}
@@ -301,10 +374,11 @@ def check(cfg):
                             calls[link] = call
                     results[f["id"]] = list(calls.values()), complete, f"{len(rows)} listings read"
                 else:
-                    calls, pages, bad = sites[f["id"]].result()
+                    calls, pages, bad, logs[f["id"]] = sites[f["id"]].result()
                     results[f["id"]] = calls, False, f"{pages} pages read, {bad} not available"
             except Exception as err:
                 results[f["id"]] = err
+    (HERE / "checked-pages.json").write_text(json.dumps(logs, indent=1, ensure_ascii=False), "utf-8")
     return results
 
 
@@ -335,7 +409,7 @@ def read_manual(funders):
         text = raw.decode("utf-8-sig")
     except UnicodeDecodeError:
         text = raw.decode("cp1252", "replace")
-    names = {key(f[k]): f["id"] for f in funders for k in ("id", "name", "short")}
+    names = {key(n): f["id"] for f in funders for n in [f["id"], f["name"], f["short"], *f.get("aliases", [])]}
     for n, row in enumerate(csv.DictReader(io.StringIO(text)), 2):
         row = {(k or "").strip().lower(): v.strip() for k, v in row.items() if isinstance(v, str)}
         if not any(row.values()):
@@ -359,6 +433,24 @@ def read_manual(funders):
     return rows, problems
 
 
+def words(items):
+    """Match whole words or phrases; a trailing * matches any ending."""
+    parts = [re.escape(w.rstrip("*")) + (r"\w*" if w.endswith("*") else r"\b") for w in items]
+    return re.compile(r"\b(?:" + "|".join(parts) + ")", re.I) if parts else re.compile(r"(?!)")
+
+
+def sort_by_relevance(cfg, data):
+    """Move calls whose names contain a "hide_words" entry to a separate list.
+
+    A "keep_words" entry in the name, or adding the call to manual.csv, overrides this.
+    """
+    hide, keep = words(cfg.get("hide_words", [])), words(cfg.get("keep_words", []))
+    for r in data.values():
+        off = [c for c in r["calls"] if not c.get("manual") and hide.search(c["call"]) and not keep.search(c["call"])]
+        r["hidden"] = off
+        r["calls"] = [c for c in r["calls"] if c not in off]
+
+
 def live(c):
     if c["deadline"]:
         return c["deadline"] >= TODAY.isoformat()
@@ -372,7 +464,7 @@ def merge(funders, results, old, manual):
         got = results[fid]
         before = [c for c in prev.get("found", []) if live(c)]
         if isinstance(got, Exception):
-            found, last_ok, state, msg = before, prev.get("last_ok", ""), "failed", str(got) or type(got).__name__
+            found, last_ok, state, msg = before, prev.get("last_ok", ""), "blocked" if isinstance(got, Blocked) else "failed", str(got) or type(got).__name__
         else:
             new, complete, msg = got
             found, last_ok, state = list(new), TODAY.isoformat(), "ok" if new else "none"
@@ -418,22 +510,63 @@ dl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 14px}.w{grid-c
 dt{font-size:.85rem;color:var(--mute)}dd{margin:2px 0 0}small{color:var(--mute);font-size:.85rem}
 dd small{display:block}.tc{display:inline-block;background:var(--wbg);color:var(--warn);border-radius:6px;padding:1px 8px;font-size:.95rem}
 .go{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:10px;background:var(--acc);color:var(--on);font-weight:600;text-decoration:none}
-details{margin:0 0 12px}summary{min-height:44px;padding:10px 0;color:var(--acc);font-weight:600;cursor:pointer}
-.next{list-style:none;margin:0 0 20px;padding:0;border-top:1px solid var(--line)}
-.next a{display:block;padding:11px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
-.next b{display:block;font-weight:600}.next span{color:var(--mute);font-size:.95rem}
-a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+details{margin:0 0 12px}.off{margin-top:32px}
+#picker{margin:0 0 22px}label{display:block;font-weight:600;margin:0 0 6px}#count{margin:10px 0 0}
+select{width:100%;min-height:48px;padding:0 12px;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--mute);border-radius:10px}summary{min-height:44px;padding:10px 0;color:var(--acc);font-weight:600;cursor:pointer}
+.next,.hid{list-style:none;margin:0 0 20px;padding:0;border-top:1px solid var(--line)}
+.next a,.hid a{display:block;padding:11px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.next b,.hid b{display:block;font-weight:600}.next span,.hid span{color:var(--mute);font-size:.95rem}
+select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 footer{padding-top:20px;padding-bottom:calc(32px + env(safe-area-inset-bottom));color:var(--mute);font-size:.9rem}
 """
 # Between daily updates, the phone hides anything that has since closed and counts the days left.
 JS = """
-const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+const $=(q,e=document)=>[...e.querySelectorAll(q)];
+const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const day=s=>Date.parse(s+'T00:00:00Z')/864e5;
-document.querySelectorAll('[data-deadline]').forEach(el=>{
-  const n=day(el.dataset.deadline)-day(p),out=el.querySelector('.left');
-  if(n<0)el.hidden=true;
-  else if(out)out.textContent=n===0?'Closes today':n===1?'1 day left':n+' days left';
+const pick=document.getElementById('month'),head=document.getElementById('soon'),none=document.getElementById('nosoon'),say=document.getElementById('count');
+const closed=el=>el.dataset.deadline&&el.dataset.deadline<today;
+$('article[data-deadline]').forEach(el=>{
+  const n=day(el.dataset.deadline)-day(today),out=el.querySelector('.left');
+  if(n>=0)out.textContent=n===0?'Closes today':n===1?'1 day left':n+' days left';
 });
+$('option',pick).forEach(o=>{if(o.value&&o.value<today.slice(0,7))o.remove()});
+document.getElementById('picker').hidden=false;
+function show(){
+  const m=pick.value,name=m?pick.selectedOptions[0].textContent:'',links=new Set();
+  // Open in the month: opened by its last day and not closed before its first.
+  $('[data-call]').forEach(el=>{
+    const o=el.dataset.opens||'',d=el.dataset.deadline||'';
+    el.hidden=closed(el)||!!m&&((o&&o.slice(0,7)>m)||(d&&d.slice(0,7)<m));
+    if(!el.hidden)links.add(el.dataset.call);
+  });
+  $('details[data-fold]').forEach(d=>{
+    const n=$('[data-call]:not([hidden])',d).length;
+    d.hidden=!n;d.querySelector('b').textContent=n;
+    if(d.dataset.fold==='dated')d.open=!!m;
+  });
+  $('details[data-regular]').forEach(d=>d.hidden=!!m);
+  $('main section').forEach(s=>{
+    const off=!!m&&!s.querySelector('[data-call]:not([hidden])');
+    s.hidden=off;document.querySelector('nav a[href="#'+s.id+'"]').hidden=off;
+  });
+  let n=0;
+  $('.next li').forEach(li=>{
+    li.hidden=closed(li)||(m?li.dataset.deadline.slice(0,7)!==m:n>=5);
+    if(!li.hidden)n++;
+  });
+  head.textContent=m?'Closing in '+name:'Next deadlines';
+  none.hidden=n>0;
+  say.hidden=!m;
+  if(m)say.textContent=links.size+(links.size===1?' call':' calls')+' open in '+name+'. '+say.dataset.missing;
+}
+pick.addEventListener('change',show);
+// Jumping to a call inside a folded list unfolds it first.
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]'),t=a&&document.getElementById(a.hash.slice(1));
+  for(let d=t&&t.closest('details');d;d=d.parentElement.closest('details'))d.open=true;
+});
+show();
 """
 TC = '<span class="tc">To confirm</span>'
 esc = html.escape
@@ -452,7 +585,7 @@ def article(c, short, anchor=""):
             close += "<small>Page lists more than one deadline; this is the next</small>"
     else:
         close = "No closing date" if c.get("rolling") else TC
-    award = esc(c["amount"]) if c.get("amount") else TC
+    award = esc(c["amount"]) if c.get("amount") else TC if c.get("scheme") or c.get("manual") else "See call page"
     if c.get("scheme") and c.get("amount"):
         award += " <small>(unchecked)</small>"
     rows = f"<div><dt>Opens</dt><dd>{opens}</dd></div><div><dt>Deadline</dt><dd>{close}</dd></div>"
@@ -467,39 +600,68 @@ def article(c, short, anchor=""):
     go = (f'<a class="go" href="{esc(link)}" target="_blank" rel="noopener" aria-label="'
           f'{esc(c["call"] + ", " + short)}">{"Find on funder site" if c.get("scheme") else "View call"}</a>'
           if re.match(r"https?://", link) else "")
-    attrs = (f' id="{anchor}"' if anchor else "") + (f' data-deadline="{c["deadline"]}"' if c.get("deadline") else "")
+    attrs = f' id="{anchor}"' if anchor else ""
+    if not c.get("scheme"):
+        attrs += f' data-call="{esc(link or c["call"])}"'
+        attrs += "".join(f' data-{k}="{c[k]}"' for k in ("opens", "deadline") if c.get(k))
     return f'<article{attrs}><h3>{esc(c["call"])}</h3><dl>{rows}</dl>{go}</article>\n'
 
 
 def render(funders, data):
-    body, soon = "", []
+    body, soon = "", {}
     for f in funders:
         r = data[f["id"]]
         if r["state"] == "ok":
             state = f'<p class="state">Checked {nice(r["last_ok"])}</p>'
         elif r["state"] == "none":
             state = f'<p class="state">Checked {nice(r["last_ok"])}. No dated calls could be read, so look on the funder’s site.</p>'
+        elif r["state"] == "blocked":
+            state = '<p class="state">This funder’s site doesn’t allow automated checks, so look there for dates.</p>'
         else:
             when = f' Last successful check {nice(r["last_ok"])}.' if r["last_ok"] else ""
             state = f'<p class="state bad">The latest check of this site failed.{when} Look on the funder’s site.</p>'
         body += f'<section id="{f["id"]}"><h2>{esc(f["name"])}</h2>'
         body += (f'<p class="note">{esc(f["note"])}</p>' if f["note"] else "") + state
+        dated, undated = [], []
         for i, c in enumerate(r["calls"]):
             anchor = f'{f["id"]}-{i + 1}'
-            body += article(c, f["short"], anchor)
-            if c["deadline"]:
-                soon.append((c["deadline"], c["call"], f["short"], anchor))
-        body += f'<details{"" if r["calls"] else " open"}><summary>Regular schemes to check</summary>'
+            (dated if c["deadline"] else undated).append(article(c, f["short"], anchor))
+            if c["deadline"]:       # a call shared by two funders is listed once
+                k = (c["deadline"], c["link"] or c["call"])
+                soon.setdefault(k, (c["call"], [], anchor))[1].append(f["short"])
+        show = 8 if len(dated) > 10 else len(dated)
+        body += "".join(dated[:show])
+        if dated[show:]:
+            body += f'<details data-fold="dated"><summary><b>{len(dated) - show}</b> later deadlines</summary>{"".join(dated[show:])}</details>'
+        if len(undated) > 3:
+            body += f'<details data-fold="undated"><summary><b>{len(undated)}</b> with no closing date</summary>{"".join(undated)}</details>'
+        else:
+            body += "".join(undated)
+        body += f'<details data-regular{"" if r["calls"] else " open"}><summary>Regular schemes to check</summary>'
         body += "".join(article({**s, "scheme": True}, f["short"]) for s in f["schemes"]) + "</details></section>\n"
-    top = "".join(f'<li data-deadline="{d}"><a href="#{a}"><b>{esc(c)}</b><span>{esc(s)}, {nice(d)}</span></a></li>'
-                  for d, c, s, a in sorted(soon)[:5])
-    top = f'<h2>Next deadlines</h2><ul class="next">{top}</ul>' if top else ""
+    top = "".join(f'<li data-deadline="{d}"{" hidden" if n >= 5 else ""}><a href="#{a}"><b>{esc(c)}</b>'
+                  f'<span>{esc(" and ".join(s))}, {nice(d)}</span></a></li>'
+                  for n, ((d, _), (c, s, a)) in enumerate(sorted(soon.items())))
+    months = "".join(f'<option value="{y}-{m:02}">{date(y, m, 1):%B %Y}</option>' for y, m in
+                     ((TODAY.year + (TODAY.month - 1 + k) // 12, (TODAY.month - 1 + k) % 12 + 1) for k in range(12)))
+    missing = [f["short"] for f in funders if not data[f["id"]]["calls"]]
+    missing = f'Not included, as no dates are known: {", ".join(missing)}.' if missing else ""
+    top = f"""<div id="picker" hidden><label for="month">Show calls open in</label>
+<select id="month"><option value="">Any month</option>{months}</select><p id="count" role="status" data-missing="{esc(missing)}" hidden></p></div>
+<h2 id="soon">Next deadlines</h2><p id="nosoon" hidden>No known deadlines.</p><ul class="next">{top}</ul>"""
+    off = {(c["link"] or c["call"]): c for f in funders for c in data[f["id"]].get("hidden", [])}
+    hidden = ""
+    if off:
+        items = "".join(f'<li data-deadline="{c["deadline"] or "9999-12-31"}"><a href="{esc(c["link"])}" target="_blank" rel="noopener"><b>{esc(c["call"])}</b>'
+                        f'<span>{"Closes " + nice(c["deadline"]) if c["deadline"] else "No closing date"}</span></a></li>'
+                        for c in sorted(off.values(), key=lambda c: c["deadline"] or "9999"))
+        hidden = f'<details class="off"><summary>{len(off)} calls hidden as not relevant</summary><ul class="hid">{items}</ul></details>'
     nav = "".join(f'<a href="#{f["id"]}">{esc(f["short"])}</a>' for f in funders)
     return f"""<!DOCTYPE html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Grant calls</title><style>{CSS}</style></head><body>
 <header><h1>Grant calls</h1><p>Updated {nice(TODAY.isoformat())}. Dates are read automatically and can be wrong or incomplete. Confirm them with the funder.</p>{top}</header>
-<nav aria-label="Jump to funder">{nav}</nav><main>{body}</main>
+<nav aria-label="Jump to funder">{nav}</nav><main>{body}{hidden}</main>
 <footer>“To confirm” means no clearly labelled date or amount was found.</footer>
 <script>{JS}</script></body></html>
 """
@@ -511,12 +673,13 @@ def main():
     old = json.loads(store.read_text("utf-8"))["funders"] if store.exists() else {}
     manual, problems = read_manual(cfg["funders"])
     data = merge(cfg["funders"], check(cfg), old, manual)
+    sort_by_relevance(cfg, data)
     page = render(cfg["funders"], data)
     store.write_text(json.dumps({"updated": TODAY.isoformat(), "funders": data}, indent=1, ensure_ascii=False), "utf-8")
     (HERE / "index.html").write_text(page, "utf-8")
 
     lines = ["| Funder | Result | Calls shown | Detail |", "|---|---|---|---|"]
-    word = {"ok": "Found calls", "none": "Nothing readable", "failed": "FAILED"}
+    word = {"ok": "Found calls", "none": "Nothing readable", "failed": "FAILED", "blocked": "Not allowed"}
     for f in cfg["funders"]:
         r = data[f["id"]]
         lines.append(f'| {f["short"]} | {word[r["state"]]} | {len(r["calls"])} | {r["message"].replace("|", "/")[:200]} |')
@@ -526,7 +689,7 @@ def main():
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as fh:
             fh.write(report + "\n")
     # A failed run makes GitHub email you, so only fail when something needs you.
-    if problems or all(r["state"] == "failed" for r in data.values()):
+    if problems or all(r["state"] in ("failed", "blocked") for r in data.values()):
         sys.exit(1)
 
 

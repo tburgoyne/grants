@@ -43,3 +43,9 @@ Edit `manual.csv`. Saving it on GitHub starts an update.
 
 `sources.json` holds each funder's starting addresses (`start`) and its regular schemes.
 Adding the exact address of a funder's grants page to the front of `start` gives the best results.
+
+## Hide or keep calls
+
+In `sources.json`, a call is hidden if its name contains anything in `hide_words`, unless it also
+contains something in `keep_words`. Matching ignores capitals, and a `*` at the end matches any ending
+(`crop*` matches "crops"). Hidden calls stay listed at the bottom of the page.

@@ -1,5 +1,60 @@
 {
   "delay_seconds": 2,
+  "hide_words": [
+    "gambling",
+    "critical mineral*",
+    "regulatory science",
+    "wearables",
+    "invite only",
+    "invited stage",
+    "policy fellowship*",
+    "justice",
+    "violence",
+    "brain disorders",
+    "CNS therapeutics",
+    "delivery to the brain",
+    "doctoral focal award*",
+    "impact acceleration",
+    "ME/CFS",
+    "Our Future Health",
+    "Connecting Culture",
+    "Knowledge Transfer Partnership*",
+    "UKRI-SBE",
+    "social science*",
+    "humanities",
+    "arts",
+    "heritage",
+    "crop*",
+    "livestock",
+    "soil",
+    "agri*",
+    "aquaculture",
+    "farm*",
+    "net zero",
+    "quantum",
+    "battery",
+    "batteries",
+    "maritime",
+    "fusion energy",
+    "transport"
+  ],
+  "keep_words": [
+    "eye",
+    "eyes",
+    "retina*",
+    "macula*",
+    "ophthalm*",
+    "sight",
+    "photoreceptor*",
+    "cilia*",
+    "ciliopath*",
+    "microscop*",
+    "imaging",
+    "mitochondria*",
+    "organelle*",
+    "membrane*",
+    "cell biology"
+  ],
   "listings": {
     "ukri": {
       "start": [
@@ -22,12 +77,6 @@
       ],
       "schemes": [
         {
-          "call": "Applicant-led research grant",
-          "usual": "Traditionally several board rounds a year",
-          "amount": "No fixed limit; typically under £1 million",
-          "link": "https://www.ukri.org/opportunity/"
-        },
-        {
           "call": "Fellowships, including Career Development Award",
           "usual": "",
           "amount": "Salary plus research costs; varies by scheme",
@@ -47,18 +96,6 @@
       ],
       "schemes": [
         {
-          "call": "Responsive mode: standard research grant",
-          "usual": "Traditionally run in rounds through the year",
-          "amount": "Up to £2 million (full economic cost)",
-          "link": "https://www.ukri.org/opportunity/"
-        },
-        {
-          "call": "Responsive mode: new investigator",
-          "usual": "",
-          "amount": "",
-          "link": "https://www.ukri.org/opportunity/"
-        },
-        {
           "call": "BBSRC Fellowships",
           "usual": "Traditionally once a year",
           "amount": "",
@@ -74,7 +111,7 @@
       "start": [
         "https://moorfieldseyecharity.org.uk/"
       ],
-      "max_pages": 25,
+      "max_pages": 40,
       "schemes": [
         {
           "call": "Research grants and early-career awards",
@@ -92,7 +129,7 @@
       "start": [
         "https://www.fightforsight.org.uk/"
       ],
-      "max_pages": 25,
+      "max_pages": 40,
       "schemes": [
         {
           "call": "Small Grant Awards",
@@ -116,7 +153,7 @@
       "start": [
         "https://www.gosh.org/"
       ],
-      "max_pages": 25,
+      "max_pages": 40,
       "schemes": [
         {
           "call": "National call for paediatric research",
@@ -138,7 +175,7 @@
         "https://www.leverhulme.ac.uk/research-fellowships",
         "https://www.leverhulme.ac.uk/philip-leverhulme-prizes"
       ],
-      "max_pages": 25,
+      "max_pages": 40,
       "schemes": [
         {
           "call": "Research Project Grants",
@@ -174,7 +211,7 @@
       "start": [
         "https://rosetreestrust.co.uk/"
       ],
-      "max_pages": 25,
+      "max_pages": 40,
       "schemes": [
         {
           "call": "Interdisciplinary Award",
@@ -237,7 +274,7 @@
         "https://www.parkinsons.org.uk/research",
         "https://www.parkinsons.org.uk/"
       ],
-      "max_pages": 25,
+      "max_pages": 40,
       "schemes": [
         {
           "call": "Project grants and other research awards",
@@ -256,7 +293,7 @@
         "https://www.alzheimers.org.uk/research",
         "https://www.alzheimers.org.uk/"
       ],
-      "max_pages": 25,
+      "max_pages": 40,
       "schemes": [
         {
           "call": "Project grants",
@@ -280,7 +317,7 @@
       "start": [
         "https://www.rbhcharity.org/"
       ],
-      "max_pages": 25,
+      "max_pages": 40,
       "schemes": [
         {
           "call": "Research and project funding",
@@ -288,6 +325,192 @@
           "amount": "",
           "link": "https://www.rbhcharity.org/"
         }
+      ]
+    },
+    {
+      "id": "wellcome",
+      "name": "Wellcome Trust",
+      "short": "Wellcome",
+      "note": "",
+      "start": [
+        "https://wellcome.org/",
+        "https://wellcome.org/research-funding",
+        "https://wellcome.org/grant-funding"
+      ],
+      "max_pages": 40,
+      "schemes": [
+        {
+          "call": "Early-Career Awards",
+          "usual": "Traditionally several rounds a year",
+          "amount": "Salary plus up to £400,000",
+          "link": "https://wellcome.org/"
+        },
+        {
+          "call": "Career Development Awards",
+          "usual": "Traditionally several rounds a year",
+          "amount": "",
+          "link": "https://wellcome.org/"
+        },
+        {
+          "call": "Discovery Awards",
+          "usual": "Traditionally several rounds a year",
+          "amount": "Up to about £3.5 million",
+          "link": "https://wellcome.org/"
+        }
+      ]
+    },
+    {
+      "id": "retina-uk",
+      "name": "Retina UK",
+      "short": "Retina UK",
+      "note": "Focused on inherited sight loss.",
+      "start": [
+        "https://retinauk.org.uk/"
+      ],
+      "max_pages": 40,
+      "schemes": [
+        {
+          "call": "Research grants",
+          "usual": "",
+          "amount": "",
+          "link": "https://retinauk.org.uk/"
+        }
+      ]
+    },
+    {
+      "id": "macular-society",
+      "name": "Macular Society",
+      "short": "Macular Society",
+      "note": "Focused on macular disease.",
+      "start": [
+        "https://www.macularsociety.org/"
+      ],
+      "max_pages": 40,
+      "schemes": [
+        {
+          "call": "Research grants and PhD studentships",
+          "usual": "",
+          "amount": "",
+          "link": "https://www.macularsociety.org/"
+        }
+      ]
+    },
+    {
+      "id": "erc",
+      "name": "European Research Council (ERC)",
+      "short": "ERC",
+      "note": "",
+      "start": [
+        "https://erc.europa.eu/",
+        "https://erc.europa.eu/apply-grant"
+      ],
+      "max_pages": 40,
+      "schemes": [
+        {
+          "call": "Starting Grant",
+          "usual": "Usually closes in October",
+          "amount": "Up to €1.5 million",
+          "link": "https://erc.europa.eu/"
+        },
+        {
+          "call": "Consolidator Grant",
+          "usual": "Usually closes in January",
+          "amount": "Up to €2 million",
+          "link": "https://erc.europa.eu/"
+        },
+        {
+          "call": "Advanced Grant",
+          "usual": "Usually closes in August",
+          "amount": "Up to €2.5 million",
+          "link": "https://erc.europa.eu/"
+        },
+        {
+          "call": "Synergy Grant",
+          "usual": "Usually closes in November",
+          "amount": "Up to €10 million",
+          "link": "https://erc.europa.eu/"
+        }
+      ]
+    },
+    {
+      "id": "academy-medical-sciences",
+      "name": "The Academy of Medical Sciences",
+      "short": "Academy of Medical Sciences",
+      "note": "",
+      "start": [
+        "https://acmedsci.ac.uk/",
+        "https://acmedsci.ac.uk/grants-and-schemes"
+      ],
+      "max_pages": 40,
+      "schemes": [
+        {
+          "call": "Springboard",
+          "usual": "Traditionally once a year",
+          "amount": "Up to £125,000 over 2 years",
+          "link": "https://acmedsci.ac.uk/"
+        },
+        {
+          "call": "Starter Grants for Clinical Lecturers",
+          "usual": "",
+          "amount": "Up to £30,000",
+          "link": "https://acmedsci.ac.uk/"
+        }
+      ]
+    },
+    {
+      "id": "royal-society",
+      "name": "The Royal Society",
+      "short": "Royal Society",
+      "note": "Covers the natural sciences and does not normally fund clinical research. Check remit.",
+      "start": [
+        "https://royalsociety.org/",
+        "https://royalsociety.org/grants/"
+      ],
+      "max_pages": 40,
+      "schemes": [
+        {
+          "call": "Research Grants",
+          "usual": "",
+          "amount": "",
+          "link": "https://royalsociety.org/"
+        },
+        {
+          "call": "University Research Fellowship",
+          "usual": "Usually closes in September",
+          "amount": "",
+          "link": "https://royalsociety.org/"
+        },
+        {
+          "call": "Dorothy Hodgkin Fellowship",
+          "usual": "",
+          "amount": "",
+          "link": "https://royalsociety.org/"
+        }
+      ]
+    },
+    {
+      "id": "asthma-lung-uk",
+      "name": "Asthma + Lung UK (includes the former British Lung Foundation)",
+      "short": "Asthma + Lung UK",
+      "note": "Focused on lung disease.",
+      "start": [
+        "https://www.asthmaandlung.org.uk/"
+      ],
+      "max_pages": 40,
+      "schemes": [
+        {
+          "call": "Research grants",
+          "usual": "",
+          "amount": "",
+          "link": "https://www.asthmaandlung.org.uk/"
+        }
+      ],
+      "aliases": [
+        "Asthma Lung UK",
+        "Asthma and Lung UK",
+        "British Lung Foundation",
+        "BLF",
+        "Asthma UK"
       ]
     }
   ]
