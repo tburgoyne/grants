@@ -1,0 +1,1312 @@
+{
+ "updated": "2026-12-27",
+ "funders": {
+  "mrc": {
+   "state": "ok",
+   "message": "126 listings read",
+   "last_ok": "2026-12-27",
+   "found": [
+    {
+     "call": "Expression of interest: Gambling data observatory pathfinder sandpit",
+     "link": "https://www.ukri.org/opportunity/gambling-data-observatory-pathfinder-sandpit/",
+     "opens": "2027-01-11",
+     "deadline": "2027-02-25",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £4,000,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "UK Korea collaboration: Engineering biology for precision therapeutic delivery to the brain",
+     "link": "https://www.ukri.org/opportunity/uk-korea-collaboration-engineering-biology-for-precision-therapeutic-delivery-to-the-brain/",
+     "opens": "2027-02-16",
+     "deadline": "2027-04-20",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "UK–Japan Collaboration: Engineering Biology for precision CNS therapeutics",
+     "link": "https://www.ukri.org/opportunity/uk-japan-collaboration-engineering-biology-for-precision-cns-therapeutics/",
+     "opens": "2027-01-26",
+     "deadline": "2027-03-23",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Pre-announcement: improving multimodal stratification of brain disorders",
+     "link": "https://www.ukri.org/opportunity/improving-multimodal-stratification-of-brain-disorders/",
+     "opens": "2027-01-07",
+     "deadline": "2027-03-09",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £435,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Doctoral focal award: UKRI venture doctorates: full stage",
+     "link": "https://www.ukri.org/opportunity/doctoral-focal-award-ukri-venture-doctorates-full-stage/",
+     "opens": "2026-12-07",
+     "deadline": "2027-03-16",
+     "rolling": false,
+     "several": false,
+     "amount": "£25,000,000 total fund",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "UKRI R&D Missions Accelerator Programme: improving justice pathways for victim survivors of VAWG",
+     "link": "https://www.ukri.org/opportunity/ukri-rd-missions-accelerator-programme-improving-justice-pathways-for-victim-survivors-of-vawg/",
+     "opens": "2026-12-01",
+     "deadline": "2027-03-04",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £3,600,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Pre-announcement: UKRI Translation: Proof of Concept 2027",
+     "link": "https://www.ukri.org/opportunity/ukri-translation-proof-of-concept-2027/",
+     "opens": "2027-01-06",
+     "deadline": "2027-03-11",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "UKRI translation: MRC proof of concept: stage one",
+     "link": "https://www.ukri.org/opportunity/mrc-proof-of-concept-stage-one/",
+     "opens": "2026-11-19",
+     "deadline": "2027-03-17",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Gambling harms research and innovation partnerships: phase two",
+     "link": "https://www.ukri.org/opportunity/gambling-harms-research-and-innovation-partnerships-phase-two/",
+     "opens": "2026-11-26",
+     "deadline": "2027-04-29",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £5,000,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Sector transition: UKRI policy fellowships 2027",
+     "link": "https://www.ukri.org/opportunity/sector-transition-ukri-policy-fellowships-2027/",
+     "opens": "2026-11-17",
+     "deadline": "2027-02-16",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "UKRI Translation: MRC Impact Acceleration Awards",
+     "link": "https://www.ukri.org/opportunity/ukri-translation-mrc-impact-acceleration-awards/",
+     "opens": "2026-11-12",
+     "deadline": "2027-03-10",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "UKRI translation: MRC proof of concept: stage two",
+     "link": "https://www.ukri.org/opportunity/mrc-proof-of-concept-stage-two/",
+     "opens": "2026-11-05",
+     "deadline": "2027-03-03",
+     "rolling": false,
+     "several": false,
+     "amount": "£10,000,000 total fund",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Wearables and observables: Understanding home learning environment",
+     "link": "https://www.ukri.org/opportunity/wearables-and-observables-understanding-home-learning-environment/",
+     "opens": "2026-11-17",
+     "deadline": "2027-01-19",
+     "rolling": false,
+     "several": false,
+     "amount": "£3,570,000 total fund",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Professional doctorate: clinical research training fellowship",
+     "link": "https://www.ukri.org/opportunity/professional-doctorate-clinical-research-training-fellowship/",
+     "opens": "2026-10-21",
+     "deadline": "2027-01-13",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Invite only: Chemical, biological, radiological and nuclear (CBRN) medical countermeasures R&D",
+     "link": "https://www.ukri.org/opportunity/invite-only-chemical-biological-radiological-and-nuclear-cbrn-medical-countermeasures-rd/",
+     "opens": "2026-11-05",
+     "deadline": "2027-01-20",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Early independence: clinician scientist fellowship",
+     "link": "https://www.ukri.org/opportunity/early-independence-clinician-scientist-fellowship/",
+     "opens": "2026-10-21",
+     "deadline": "2027-01-13",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "MRC: partnership grant: applicant-led",
+     "link": "https://www.ukri.org/opportunity/mrc-partnership-grant-applicant-led/",
+     "opens": "2026-10-12",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "MRC: new investigator research grant: applicant-led",
+     "link": "https://www.ukri.org/opportunity/mrc-new-investigator-research-grant-applicant-led/",
+     "opens": "2026-10-12",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "MRC: research grant: applicant-led",
+     "link": "https://www.ukri.org/opportunity/mrc-research-grant-applicant-led/",
+     "opens": "2026-10-12",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Capacity building: clinical research training fellowship",
+     "link": "https://www.ukri.org/opportunity/capacity-building-clinical-research-training-fellowship/",
+     "opens": "2026-10-21",
+     "deadline": "2027-01-13",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Experimental medicine: invited stage two application",
+     "link": "https://www.ukri.org/opportunity/experimental-medicine-invited-stage-two-application/",
+     "opens": "2026-10-08",
+     "deadline": "2027-02-24",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Experimental medicine stage one",
+     "link": "https://www.ukri.org/opportunity/experimental-medicine/",
+     "opens": "2026-10-08",
+     "deadline": "2027-04-14",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Experimental medicine to define mechanisms of gambling disorder: stage one",
+     "link": "https://www.ukri.org/opportunity/experimental-medicine-to-define-mechanisms-of-gambling-disorder/",
+     "opens": "2026-10-08",
+     "deadline": "2027-04-14",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £3,000,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Centres of Excellence for Regulatory Science and Innovation",
+     "link": "https://www.ukri.org/opportunity/centres-of-excellence-for-regulatory-science-and-innovation/",
+     "opens": "2026-09-22",
+     "deadline": "2027-01-12",
+     "rolling": false,
+     "several": false,
+     "amount": "£20,000,000 total fund",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Small molecule high throughput screen using AstraZeneca facilities",
+     "link": "https://www.ukri.org/opportunity/small-molecule-high-throughput-screen-using-astrazeneca-facilities/",
+     "opens": "2026-09-10",
+     "deadline": "2027-09-08",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £270,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "MRC Centre of Research Excellence: round five: outline application",
+     "link": "https://www.ukri.org/opportunity/mrc-centre-of-research-excellence-round-five/",
+     "opens": "2026-10-01",
+     "deadline": "2027-02-03",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £26,250,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Daphne Jackson Trust fellowship",
+     "link": "https://www.ukri.org/opportunity/daphne-jackson-fellowship/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Using the ‘Our Future Health’ data resource for research",
+     "link": "https://www.ukri.org/opportunity/using-the-our-future-health-data-resource-for-research/",
+     "opens": "2026-03-23",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "£1,000,000 total fund",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Isambard-AI and Zenith AIRR supercomputers: Gateway route",
+     "link": "https://www.ukri.org/opportunity/access-to-isambard-ai-and-zenith-airr-supercomputers-gateway-route/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Isambard-AI and Zenith AIRR supercomputers: Rapid Access route",
+     "link": "https://www.ukri.org/opportunity/isambard-ai-and-zenith-airr-supercomputers-rapid-access-route/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Collaborate with researchers in Norway",
+     "link": "https://www.ukri.org/opportunity/collaborate-with-researchers-in-norway/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Collaborate with the functional genomics screening laboratory",
+     "link": "https://www.ukri.org/opportunity/collaborate-with-the-functional-genomics-screening-laboratory/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Collaborate with researchers in Luxembourg",
+     "link": "https://www.ukri.org/opportunity/collaborate-with-researchers-in-luxembourg/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Researching ME/CFS: priority area",
+     "link": "https://www.ukri.org/opportunity/researching-me-cfs-priority-area/",
+     "opens": "2003-05-01",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Collaborate with researchers in Brazil",
+     "link": "https://www.ukri.org/opportunity/collaborate-with-researchers-in-brazil/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    }
+   ],
+   "calls": [
+    {
+     "call": "Centres of Excellence for Regulatory Science and Innovation",
+     "link": "https://www.ukri.org/opportunity/centres-of-excellence-for-regulatory-science-and-innovation/",
+     "opens": "2026-09-22",
+     "deadline": "2027-01-12",
+     "rolling": false,
+     "several": false,
+     "amount": "£20,000,000 total fund",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Capacity building: clinical research training fellowship",
+     "link": "https://www.ukri.org/opportunity/capacity-building-clinical-research-training-fellowship/",
+     "opens": "2026-10-21",
+     "deadline": "2027-01-13",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Early independence: clinician scientist fellowship",
+     "link": "https://www.ukri.org/opportunity/early-independence-clinician-scientist-fellowship/",
+     "opens": "2026-10-21",
+     "deadline": "2027-01-13",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Professional doctorate: clinical research training fellowship",
+     "link": "https://www.ukri.org/opportunity/professional-doctorate-clinical-research-training-fellowship/",
+     "opens": "2026-10-21",
+     "deadline": "2027-01-13",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Wearables and observables: Understanding home learning environment",
+     "link": "https://www.ukri.org/opportunity/wearables-and-observables-understanding-home-learning-environment/",
+     "opens": "2026-11-17",
+     "deadline": "2027-01-19",
+     "rolling": false,
+     "several": false,
+     "amount": "£3,570,000 total fund",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Invite only: Chemical, biological, radiological and nuclear (CBRN) medical countermeasures R&D",
+     "link": "https://www.ukri.org/opportunity/invite-only-chemical-biological-radiological-and-nuclear-cbrn-medical-countermeasures-rd/",
+     "opens": "2026-11-05",
+     "deadline": "2027-01-20",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "MRC Centre of Research Excellence: round five: outline application",
+     "link": "https://www.ukri.org/opportunity/mrc-centre-of-research-excellence-round-five/",
+     "opens": "2026-10-01",
+     "deadline": "2027-02-03",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £26,250,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Sector transition: UKRI policy fellowships 2027",
+     "link": "https://www.ukri.org/opportunity/sector-transition-ukri-policy-fellowships-2027/",
+     "opens": "2026-11-17",
+     "deadline": "2027-02-16",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Experimental medicine: invited stage two application",
+     "link": "https://www.ukri.org/opportunity/experimental-medicine-invited-stage-two-application/",
+     "opens": "2026-10-08",
+     "deadline": "2027-02-24",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Expression of interest: Gambling data observatory pathfinder sandpit",
+     "link": "https://www.ukri.org/opportunity/gambling-data-observatory-pathfinder-sandpit/",
+     "opens": "2027-01-11",
+     "deadline": "2027-02-25",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £4,000,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "UKRI translation: MRC proof of concept: stage two",
+     "link": "https://www.ukri.org/opportunity/mrc-proof-of-concept-stage-two/",
+     "opens": "2026-11-05",
+     "deadline": "2027-03-03",
+     "rolling": false,
+     "several": false,
+     "amount": "£10,000,000 total fund",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "UKRI R&D Missions Accelerator Programme: improving justice pathways for victim survivors of VAWG",
+     "link": "https://www.ukri.org/opportunity/ukri-rd-missions-accelerator-programme-improving-justice-pathways-for-victim-survivors-of-vawg/",
+     "opens": "2026-12-01",
+     "deadline": "2027-03-04",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £3,600,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Pre-announcement: improving multimodal stratification of brain disorders",
+     "link": "https://www.ukri.org/opportunity/improving-multimodal-stratification-of-brain-disorders/",
+     "opens": "2027-01-07",
+     "deadline": "2027-03-09",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £435,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "UKRI Translation: MRC Impact Acceleration Awards",
+     "link": "https://www.ukri.org/opportunity/ukri-translation-mrc-impact-acceleration-awards/",
+     "opens": "2026-11-12",
+     "deadline": "2027-03-10",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Pre-announcement: UKRI Translation: Proof of Concept 2027",
+     "link": "https://www.ukri.org/opportunity/ukri-translation-proof-of-concept-2027/",
+     "opens": "2027-01-06",
+     "deadline": "2027-03-11",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Doctoral focal award: UKRI venture doctorates: full stage",
+     "link": "https://www.ukri.org/opportunity/doctoral-focal-award-ukri-venture-doctorates-full-stage/",
+     "opens": "2026-12-07",
+     "deadline": "2027-03-16",
+     "rolling": false,
+     "several": false,
+     "amount": "£25,000,000 total fund",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "UKRI translation: MRC proof of concept: stage one",
+     "link": "https://www.ukri.org/opportunity/mrc-proof-of-concept-stage-one/",
+     "opens": "2026-11-19",
+     "deadline": "2027-03-17",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "UK–Japan Collaboration: Engineering Biology for precision CNS therapeutics",
+     "link": "https://www.ukri.org/opportunity/uk-japan-collaboration-engineering-biology-for-precision-cns-therapeutics/",
+     "opens": "2027-01-26",
+     "deadline": "2027-03-23",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Experimental medicine stage one",
+     "link": "https://www.ukri.org/opportunity/experimental-medicine/",
+     "opens": "2026-10-08",
+     "deadline": "2027-04-14",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Experimental medicine to define mechanisms of gambling disorder: stage one",
+     "link": "https://www.ukri.org/opportunity/experimental-medicine-to-define-mechanisms-of-gambling-disorder/",
+     "opens": "2026-10-08",
+     "deadline": "2027-04-14",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £3,000,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "UK Korea collaboration: Engineering biology for precision therapeutic delivery to the brain",
+     "link": "https://www.ukri.org/opportunity/uk-korea-collaboration-engineering-biology-for-precision-therapeutic-delivery-to-the-brain/",
+     "opens": "2027-02-16",
+     "deadline": "2027-04-20",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Gambling harms research and innovation partnerships: phase two",
+     "link": "https://www.ukri.org/opportunity/gambling-harms-research-and-innovation-partnerships-phase-two/",
+     "opens": "2026-11-26",
+     "deadline": "2027-04-29",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £5,000,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Small molecule high throughput screen using AstraZeneca facilities",
+     "link": "https://www.ukri.org/opportunity/small-molecule-high-throughput-screen-using-astrazeneca-facilities/",
+     "opens": "2026-09-10",
+     "deadline": "2027-09-08",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £270,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Collaborate with researchers in Brazil",
+     "link": "https://www.ukri.org/opportunity/collaborate-with-researchers-in-brazil/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Collaborate with researchers in Luxembourg",
+     "link": "https://www.ukri.org/opportunity/collaborate-with-researchers-in-luxembourg/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Collaborate with researchers in Norway",
+     "link": "https://www.ukri.org/opportunity/collaborate-with-researchers-in-norway/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Collaborate with the functional genomics screening laboratory",
+     "link": "https://www.ukri.org/opportunity/collaborate-with-the-functional-genomics-screening-laboratory/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Daphne Jackson Trust fellowship",
+     "link": "https://www.ukri.org/opportunity/daphne-jackson-fellowship/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Isambard-AI and Zenith AIRR supercomputers: Gateway route",
+     "link": "https://www.ukri.org/opportunity/access-to-isambard-ai-and-zenith-airr-supercomputers-gateway-route/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Isambard-AI and Zenith AIRR supercomputers: Rapid Access route",
+     "link": "https://www.ukri.org/opportunity/isambard-ai-and-zenith-airr-supercomputers-rapid-access-route/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "MRC: new investigator research grant: applicant-led",
+     "link": "https://www.ukri.org/opportunity/mrc-new-investigator-research-grant-applicant-led/",
+     "opens": "2026-10-12",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "MRC: partnership grant: applicant-led",
+     "link": "https://www.ukri.org/opportunity/mrc-partnership-grant-applicant-led/",
+     "opens": "2026-10-12",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "MRC: research grant: applicant-led",
+     "link": "https://www.ukri.org/opportunity/mrc-research-grant-applicant-led/",
+     "opens": "2026-10-12",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Researching ME/CFS: priority area",
+     "link": "https://www.ukri.org/opportunity/researching-me-cfs-priority-area/",
+     "opens": "2003-05-01",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Using the ‘Our Future Health’ data resource for research",
+     "link": "https://www.ukri.org/opportunity/using-the-our-future-health-data-resource-for-research/",
+     "opens": "2026-03-23",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "£1,000,000 total fund",
+     "seen": "2026-12-27"
+    }
+   ]
+  },
+  "bbsrc": {
+   "state": "ok",
+   "message": "126 listings read",
+   "last_ok": "2026-12-27",
+   "found": [
+    {
+     "call": "Expression of interest: Gambling data observatory pathfinder sandpit",
+     "link": "https://www.ukri.org/opportunity/gambling-data-observatory-pathfinder-sandpit/",
+     "opens": "2027-01-11",
+     "deadline": "2027-02-25",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £4,000,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Doctoral focal award: UKRI venture doctorates: full stage",
+     "link": "https://www.ukri.org/opportunity/doctoral-focal-award-ukri-venture-doctorates-full-stage/",
+     "opens": "2026-12-07",
+     "deadline": "2027-03-16",
+     "rolling": false,
+     "several": false,
+     "amount": "£25,000,000 total fund",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "UKRI R&D Missions Accelerator Programme: improving justice pathways for victim survivors of VAWG",
+     "link": "https://www.ukri.org/opportunity/ukri-rd-missions-accelerator-programme-improving-justice-pathways-for-victim-survivors-of-vawg/",
+     "opens": "2026-12-01",
+     "deadline": "2027-03-04",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £3,600,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Pre-announcement: UKRI Translation: Proof of Concept 2027",
+     "link": "https://www.ukri.org/opportunity/ukri-translation-proof-of-concept-2027/",
+     "opens": "2027-01-06",
+     "deadline": "2027-03-11",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Sector transition: UKRI policy fellowships 2027",
+     "link": "https://www.ukri.org/opportunity/sector-transition-ukri-policy-fellowships-2027/",
+     "opens": "2026-11-17",
+     "deadline": "2027-02-16",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Wearables and observables: Understanding home learning environment",
+     "link": "https://www.ukri.org/opportunity/wearables-and-observables-understanding-home-learning-environment/",
+     "opens": "2026-11-17",
+     "deadline": "2027-01-19",
+     "rolling": false,
+     "several": false,
+     "amount": "£3,570,000 total fund",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "2026 to 2027 strategic Longer and Larger (sLoLa): full stage",
+     "link": "https://www.ukri.org/opportunity/2026-to-2027-strategic-longer-and-larger-slola/",
+     "opens": "2026-11-06",
+     "deadline": "2027-02-09",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "International Travel Award Scheme for the Biological Sciences",
+     "link": "https://www.ukri.org/opportunity/bbsrc-international-travel-award-scheme/",
+     "opens": "2026-10-21",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "Up to £3,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Advancing solutions for critical mineral production and recycling",
+     "link": "https://www.ukri.org/opportunity/advancing-solutions-for-critical-mineral-production-and-recycling/",
+     "opens": "2026-10-14",
+     "deadline": "2027-01-07",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £305,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Mid-range equipment for biosciences research: ALERT 2026",
+     "link": "https://www.ukri.org/opportunity/mid-range-equipment-for-biosciences-research-alert-2026/",
+     "opens": "2026-10-22",
+     "deadline": "2027-01-14",
+     "rolling": false,
+     "several": false,
+     "amount": "£13,000,000 total fund",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Experimental medicine to define mechanisms of gambling disorder: stage one",
+     "link": "https://www.ukri.org/opportunity/experimental-medicine-to-define-mechanisms-of-gambling-disorder/",
+     "opens": "2026-10-08",
+     "deadline": "2027-04-14",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £3,000,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "BBSRC Brazil pump-priming award (FAPPA)",
+     "link": "https://www.ukri.org/opportunity/bbsrc-brazil-pump-priming-award-fappa/",
+     "opens": "2026-07-29",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "Up to £35,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Connecting Culture Fund",
+     "link": "https://www.ukri.org/opportunity/connecting-culture-fund/",
+     "opens": "2026-07-27",
+     "deadline": "2027-09-30",
+     "rolling": false,
+     "several": false,
+     "amount": "£309,000 total fund",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Daphne Jackson Trust fellowship",
+     "link": "https://www.ukri.org/opportunity/daphne-jackson-fellowship/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "BBSRC standard research grant: applicant-led mode",
+     "link": "https://www.ukri.org/opportunity/bbsrc-standard-research-grant-applicant-led-mode/",
+     "opens": "2026-05-01",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "Up to £2,000,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "BBSRC new investigator award: applicant-led mode",
+     "link": "https://www.ukri.org/opportunity/bbsrc-new-investigator-award-applicant-led-mode/",
+     "opens": "2026-05-01",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "Up to £2,000,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Isambard-AI and Zenith AIRR supercomputers: Gateway route",
+     "link": "https://www.ukri.org/opportunity/access-to-isambard-ai-and-zenith-airr-supercomputers-gateway-route/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Isambard-AI and Zenith AIRR supercomputers: Rapid Access route",
+     "link": "https://www.ukri.org/opportunity/isambard-ai-and-zenith-airr-supercomputers-rapid-access-route/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Collaborate with researchers in Luxembourg",
+     "link": "https://www.ukri.org/opportunity/collaborate-with-researchers-in-luxembourg/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Collaborate with researchers in Brazil",
+     "link": "https://www.ukri.org/opportunity/collaborate-with-researchers-in-brazil/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "UKRI-SBE lead agency opportunity",
+     "link": "https://www.ukri.org/opportunity/ukri-sbe-lead-agency-opportunity/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "Up to £1,000,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Knowledge Transfer Partnership",
+     "link": "https://www.ukri.org/opportunity/knowledge-transfer-partnership/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    }
+   ],
+   "calls": [
+    {
+     "call": "Advancing solutions for critical mineral production and recycling",
+     "link": "https://www.ukri.org/opportunity/advancing-solutions-for-critical-mineral-production-and-recycling/",
+     "opens": "2026-10-14",
+     "deadline": "2027-01-07",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £305,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Mid-range equipment for biosciences research: ALERT 2026",
+     "link": "https://www.ukri.org/opportunity/mid-range-equipment-for-biosciences-research-alert-2026/",
+     "opens": "2026-10-22",
+     "deadline": "2027-01-14",
+     "rolling": false,
+     "several": false,
+     "amount": "£13,000,000 total fund",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Wearables and observables: Understanding home learning environment",
+     "link": "https://www.ukri.org/opportunity/wearables-and-observables-understanding-home-learning-environment/",
+     "opens": "2026-11-17",
+     "deadline": "2027-01-19",
+     "rolling": false,
+     "several": false,
+     "amount": "£3,570,000 total fund",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "2026 to 2027 strategic Longer and Larger (sLoLa): full stage",
+     "link": "https://www.ukri.org/opportunity/2026-to-2027-strategic-longer-and-larger-slola/",
+     "opens": "2026-11-06",
+     "deadline": "2027-02-09",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Sector transition: UKRI policy fellowships 2027",
+     "link": "https://www.ukri.org/opportunity/sector-transition-ukri-policy-fellowships-2027/",
+     "opens": "2026-11-17",
+     "deadline": "2027-02-16",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Expression of interest: Gambling data observatory pathfinder sandpit",
+     "link": "https://www.ukri.org/opportunity/gambling-data-observatory-pathfinder-sandpit/",
+     "opens": "2027-01-11",
+     "deadline": "2027-02-25",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £4,000,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "UKRI R&D Missions Accelerator Programme: improving justice pathways for victim survivors of VAWG",
+     "link": "https://www.ukri.org/opportunity/ukri-rd-missions-accelerator-programme-improving-justice-pathways-for-victim-survivors-of-vawg/",
+     "opens": "2026-12-01",
+     "deadline": "2027-03-04",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £3,600,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Pre-announcement: UKRI Translation: Proof of Concept 2027",
+     "link": "https://www.ukri.org/opportunity/ukri-translation-proof-of-concept-2027/",
+     "opens": "2027-01-06",
+     "deadline": "2027-03-11",
+     "rolling": false,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Doctoral focal award: UKRI venture doctorates: full stage",
+     "link": "https://www.ukri.org/opportunity/doctoral-focal-award-ukri-venture-doctorates-full-stage/",
+     "opens": "2026-12-07",
+     "deadline": "2027-03-16",
+     "rolling": false,
+     "several": false,
+     "amount": "£25,000,000 total fund",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Experimental medicine to define mechanisms of gambling disorder: stage one",
+     "link": "https://www.ukri.org/opportunity/experimental-medicine-to-define-mechanisms-of-gambling-disorder/",
+     "opens": "2026-10-08",
+     "deadline": "2027-04-14",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £3,000,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Connecting Culture Fund",
+     "link": "https://www.ukri.org/opportunity/connecting-culture-fund/",
+     "opens": "2026-07-27",
+     "deadline": "2027-09-30",
+     "rolling": false,
+     "several": false,
+     "amount": "£309,000 total fund",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "BBSRC Brazil pump-priming award (FAPPA)",
+     "link": "https://www.ukri.org/opportunity/bbsrc-brazil-pump-priming-award-fappa/",
+     "opens": "2026-07-29",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "Up to £35,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "BBSRC new investigator award: applicant-led mode",
+     "link": "https://www.ukri.org/opportunity/bbsrc-new-investigator-award-applicant-led-mode/",
+     "opens": "2026-05-01",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "Up to £2,000,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "BBSRC standard research grant: applicant-led mode",
+     "link": "https://www.ukri.org/opportunity/bbsrc-standard-research-grant-applicant-led-mode/",
+     "opens": "2026-05-01",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "Up to £2,000,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Collaborate with researchers in Brazil",
+     "link": "https://www.ukri.org/opportunity/collaborate-with-researchers-in-brazil/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Collaborate with researchers in Luxembourg",
+     "link": "https://www.ukri.org/opportunity/collaborate-with-researchers-in-luxembourg/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Daphne Jackson Trust fellowship",
+     "link": "https://www.ukri.org/opportunity/daphne-jackson-fellowship/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "International Travel Award Scheme for the Biological Sciences",
+     "link": "https://www.ukri.org/opportunity/bbsrc-international-travel-award-scheme/",
+     "opens": "2026-10-21",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "Up to £3,000",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Isambard-AI and Zenith AIRR supercomputers: Gateway route",
+     "link": "https://www.ukri.org/opportunity/access-to-isambard-ai-and-zenith-airr-supercomputers-gateway-route/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Isambard-AI and Zenith AIRR supercomputers: Rapid Access route",
+     "link": "https://www.ukri.org/opportunity/isambard-ai-and-zenith-airr-supercomputers-rapid-access-route/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Knowledge Transfer Partnership",
+     "link": "https://www.ukri.org/opportunity/knowledge-transfer-partnership/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "UKRI-SBE lead agency opportunity",
+     "link": "https://www.ukri.org/opportunity/ukri-sbe-lead-agency-opportunity/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "amount": "Up to £1,000,000",
+     "seen": "2026-12-27"
+    }
+   ]
+  },
+  "moorfields": {
+   "state": "none",
+   "message": "1 pages read, 0 not available",
+   "last_ok": "2026-12-27",
+   "found": [],
+   "calls": []
+  },
+  "fight-for-sight": {
+   "state": "none",
+   "message": "19 pages read, 1 not available",
+   "last_ok": "2026-12-27",
+   "found": [],
+   "calls": []
+  },
+  "gosh": {
+   "state": "none",
+   "message": "25 pages read, 1 not available",
+   "last_ok": "2026-12-27",
+   "found": [],
+   "calls": []
+  },
+  "leverhulme": {
+   "state": "failed",
+   "message": "the site refuses automated visits",
+   "last_ok": "",
+   "found": [],
+   "calls": []
+  },
+  "rosetrees": {
+   "state": "none",
+   "message": "1 pages read, 0 not available",
+   "last_ok": "2026-12-27",
+   "found": [],
+   "calls": []
+  },
+  "nihr": {
+   "state": "failed",
+   "message": "the site refuses automated visits",
+   "last_ok": "",
+   "found": [],
+   "calls": []
+  },
+  "parkinsons": {
+   "state": "ok",
+   "message": "25 pages read, 4 not available",
+   "last_ok": "2026-12-27",
+   "found": [
+    {
+     "call": "Project grants",
+     "link": "https://www.parkinsons.org.uk/research/funding-grants/project-grants",
+     "opens": "",
+     "deadline": "2027-01-07",
+     "rolling": false,
+     "several": true,
+     "amount": "Up to £400,000,",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Drug accelerator awards",
+     "link": "https://www.parkinsons.org.uk/research/funding-grants/drug-accelerator-awards",
+     "opens": "",
+     "deadline": "2027-01-14",
+     "rolling": false,
+     "several": true,
+     "amount": "",
+     "seen": "2026-12-27"
+    }
+   ],
+   "calls": [
+    {
+     "call": "Project grants",
+     "link": "https://www.parkinsons.org.uk/research/funding-grants/project-grants",
+     "opens": "",
+     "deadline": "2027-01-07",
+     "rolling": false,
+     "several": true,
+     "amount": "Up to £400,000,",
+     "seen": "2026-12-27"
+    },
+    {
+     "call": "Drug accelerator awards",
+     "link": "https://www.parkinsons.org.uk/research/funding-grants/drug-accelerator-awards",
+     "opens": "",
+     "deadline": "2027-01-14",
+     "rolling": false,
+     "several": true,
+     "amount": "",
+     "seen": "2026-12-27"
+    }
+   ]
+  },
+  "alzheimers": {
+   "state": "ok",
+   "message": "25 pages read, 1 not available",
+   "last_ok": "2026-12-27",
+   "found": [
+    {
+     "call": "Strategic funding call: Accelerating Translation in Non-Alzheimer's dementia",
+     "link": "https://www.alzheimers.org.uk/what-we-do/researchers/our-funding-schemes/strategic-funding-non-alzheimers-dementia",
+     "opens": "2026-06-08",
+     "deadline": "2027-01-08",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £2million",
+     "seen": "2026-12-27"
+    }
+   ],
+   "calls": [
+    {
+     "call": "Strategic funding call: Accelerating Translation in Non-Alzheimer's dementia",
+     "link": "https://www.alzheimers.org.uk/what-we-do/researchers/our-funding-schemes/strategic-funding-non-alzheimers-dementia",
+     "opens": "2026-06-08",
+     "deadline": "2027-01-08",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £2million",
+     "seen": "2026-12-27"
+    }
+   ]
+  },
+  "rbhh": {
+   "state": "ok",
+   "message": "8 pages read, 14 not available",
+   "last_ok": "2026-12-27",
+   "found": [
+    {
+     "call": "Research Fund Seed Grants",
+     "link": "https://www.rbhcharity.org/research-fund-seed-grants-2026-27/",
+     "opens": "",
+     "deadline": "2027-02-28",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £40,000",
+     "seen": "2026-12-27"
+    }
+   ],
+   "calls": [
+    {
+     "call": "Research Fund Seed Grants",
+     "link": "https://www.rbhcharity.org/research-fund-seed-grants-2026-27/",
+     "opens": "",
+     "deadline": "2027-02-28",
+     "rolling": false,
+     "several": false,
+     "amount": "Up to £40,000",
+     "seen": "2026-12-27"
+    }
+   ]
+  }
+ }
+}
