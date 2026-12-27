@@ -1,0 +1,294 @@
+{
+  "delay_seconds": 2,
+  "listings": {
+    "ukri": {
+      "start": [
+        "https://www.ukri.org/opportunity/?filter_status%5B%5D=open&filter_status%5B%5D=upcoming",
+        "https://www.ukri.org/opportunity/"
+      ],
+      "max_pages": 40
+    }
+  },
+  "funders": [
+    {
+      "id": "mrc",
+      "name": "Medical Research Council (MRC)",
+      "short": "MRC",
+      "note": "",
+      "source": "ukri",
+      "match": [
+        "Medical Research Council",
+        "MRC"
+      ],
+      "schemes": [
+        {
+          "call": "Applicant-led research grant",
+          "usual": "Traditionally several board rounds a year",
+          "amount": "No fixed limit; typically under £1 million",
+          "link": "https://www.ukri.org/opportunity/"
+        },
+        {
+          "call": "Fellowships, including Career Development Award",
+          "usual": "",
+          "amount": "Salary plus research costs; varies by scheme",
+          "link": "https://www.ukri.org/opportunity/"
+        }
+      ]
+    },
+    {
+      "id": "bbsrc",
+      "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+      "short": "BBSRC",
+      "note": "",
+      "source": "ukri",
+      "match": [
+        "Biotechnology and Biological Sciences Research Council",
+        "BBSRC"
+      ],
+      "schemes": [
+        {
+          "call": "Responsive mode: standard research grant",
+          "usual": "Traditionally run in rounds through the year",
+          "amount": "Up to £2 million (full economic cost)",
+          "link": "https://www.ukri.org/opportunity/"
+        },
+        {
+          "call": "Responsive mode: new investigator",
+          "usual": "",
+          "amount": "",
+          "link": "https://www.ukri.org/opportunity/"
+        },
+        {
+          "call": "BBSRC Fellowships",
+          "usual": "Traditionally once a year",
+          "amount": "",
+          "link": "https://www.ukri.org/opportunity/"
+        }
+      ]
+    },
+    {
+      "id": "moorfields",
+      "name": "Moorfields Eye Charity",
+      "short": "Moorfields",
+      "note": "Awards have mainly supported Moorfields Eye Hospital and the UCL Institute of Ophthalmology. Check eligibility.",
+      "start": [
+        "https://moorfieldseyecharity.org.uk/"
+      ],
+      "max_pages": 25,
+      "schemes": [
+        {
+          "call": "Research grants and early-career awards",
+          "usual": "",
+          "amount": "",
+          "link": "https://moorfieldseyecharity.org.uk/"
+        }
+      ]
+    },
+    {
+      "id": "fight-for-sight",
+      "name": "Fight for Sight",
+      "short": "Fight for Sight",
+      "note": "",
+      "start": [
+        "https://www.fightforsight.org.uk/"
+      ],
+      "max_pages": 25,
+      "schemes": [
+        {
+          "call": "Small Grant Awards",
+          "usual": "",
+          "amount": "Up to £15,000",
+          "link": "https://www.fightforsight.org.uk/"
+        },
+        {
+          "call": "Project grants, PhD studentships and fellowships",
+          "usual": "",
+          "amount": "",
+          "link": "https://www.fightforsight.org.uk/"
+        }
+      ]
+    },
+    {
+      "id": "gosh",
+      "name": "Great Ormond Street Hospital Charity",
+      "short": "GOSH Charity",
+      "note": "Focused on childhood illness and child health.",
+      "start": [
+        "https://www.gosh.org/"
+      ],
+      "max_pages": 25,
+      "schemes": [
+        {
+          "call": "National call for paediatric research",
+          "usual": "Traditionally once a year",
+          "amount": "Up to about £250,000",
+          "link": "https://www.gosh.org/"
+        }
+      ]
+    },
+    {
+      "id": "leverhulme",
+      "name": "Leverhulme Trust",
+      "short": "Leverhulme",
+      "note": "The Trust does not normally fund research on disease or research intended to inform clinical practice. Basic cell biology may fit.",
+      "start": [
+        "https://www.leverhulme.ac.uk/",
+        "https://www.leverhulme.ac.uk/research-project-grants",
+        "https://www.leverhulme.ac.uk/early-career-fellowships",
+        "https://www.leverhulme.ac.uk/research-fellowships",
+        "https://www.leverhulme.ac.uk/philip-leverhulme-prizes"
+      ],
+      "max_pages": 25,
+      "schemes": [
+        {
+          "call": "Research Project Grants",
+          "usual": "Outline applications traditionally accepted all year",
+          "amount": "Up to £500,000 over up to 5 years",
+          "link": "https://www.leverhulme.ac.uk/research-project-grants"
+        },
+        {
+          "call": "Early Career Fellowships",
+          "usual": "Usually opens in January and closes in late February",
+          "amount": "Half of salary (capped), plus research expenses",
+          "link": "https://www.leverhulme.ac.uk/early-career-fellowships"
+        },
+        {
+          "call": "Research Fellowships",
+          "usual": "Usually closes in November",
+          "amount": "Up to about £70,000",
+          "link": "https://www.leverhulme.ac.uk/research-fellowships"
+        },
+        {
+          "call": "Philip Leverhulme Prizes",
+          "usual": "Usually closes in May; eligible subjects rotate each year",
+          "amount": "£100,000",
+          "link": "https://www.leverhulme.ac.uk/philip-leverhulme-prizes"
+        }
+      ]
+    },
+    {
+      "id": "rosetrees",
+      "name": "Rosetrees Trust",
+      "short": "Rosetrees",
+      "note": "",
+      "start": [
+        "https://rosetreestrust.co.uk/"
+      ],
+      "max_pages": 25,
+      "schemes": [
+        {
+          "call": "Interdisciplinary Award",
+          "usual": "Traditionally once a year; theme changes",
+          "amount": "Up to £300,000 over 3 years",
+          "link": "https://rosetreestrust.co.uk/"
+        },
+        {
+          "call": "Other research and early-career awards",
+          "usual": "",
+          "amount": "",
+          "link": "https://rosetreestrust.co.uk/"
+        }
+      ]
+    },
+    {
+      "id": "nihr",
+      "name": "National Institute for Health and Care Research (NIHR)",
+      "short": "NIHR",
+      "note": "Funds applied health research, usually not basic laboratory work.",
+      "start": [
+        "https://www.nihr.ac.uk/funding-opportunities",
+        "https://www.nihr.ac.uk/researchers/funding-opportunities/",
+        "https://www.nihr.ac.uk/"
+      ],
+      "max_pages": 60,
+      "schemes": [
+        {
+          "call": "Research for Patient Benefit (RfPB)",
+          "usual": "Traditionally several competitions a year",
+          "amount": "Up to about £500,000, depending on tier",
+          "link": "https://www.nihr.ac.uk/"
+        },
+        {
+          "call": "Efficacy and Mechanism Evaluation (EME)",
+          "usual": "Traditionally several rounds a year",
+          "amount": "No fixed limit",
+          "link": "https://www.nihr.ac.uk/"
+        },
+        {
+          "call": "Invention for Innovation (i4i)",
+          "usual": "",
+          "amount": "Varies by award",
+          "link": "https://www.nihr.ac.uk/"
+        },
+        {
+          "call": "Advanced Fellowship",
+          "usual": "Traditionally twice a year",
+          "amount": "Salary plus research and training costs",
+          "link": "https://www.nihr.ac.uk/"
+        }
+      ]
+    },
+    {
+      "id": "parkinsons",
+      "name": "Parkinson’s UK",
+      "short": "Parkinson’s UK",
+      "note": "",
+      "start": [
+        "https://www.parkinsons.org.uk/research",
+        "https://www.parkinsons.org.uk/"
+      ],
+      "max_pages": 25,
+      "schemes": [
+        {
+          "call": "Project grants and other research awards",
+          "usual": "",
+          "amount": "",
+          "link": "https://www.parkinsons.org.uk/research"
+        }
+      ]
+    },
+    {
+      "id": "alzheimers",
+      "name": "Alzheimer’s Society",
+      "short": "Alzheimer’s Society",
+      "note": "",
+      "start": [
+        "https://www.alzheimers.org.uk/research",
+        "https://www.alzheimers.org.uk/"
+      ],
+      "max_pages": 25,
+      "schemes": [
+        {
+          "call": "Project grants",
+          "usual": "",
+          "amount": "",
+          "link": "https://www.alzheimers.org.uk/research"
+        },
+        {
+          "call": "Fellowships and early-career awards",
+          "usual": "",
+          "amount": "",
+          "link": "https://www.alzheimers.org.uk/research"
+        }
+      ]
+    },
+    {
+      "id": "rbhh",
+      "name": "Royal Brompton & Harefield Hospitals Charity",
+      "short": "Brompton & Harefield",
+      "note": "Heart and lung focus. Funding may be limited to projects linked to the two hospitals. Check eligibility.",
+      "start": [
+        "https://www.rbhcharity.org/"
+      ],
+      "max_pages": 25,
+      "schemes": [
+        {
+          "call": "Research and project funding",
+          "usual": "",
+          "amount": "",
+          "link": "https://www.rbhcharity.org/"
+        }
+      ]
+    }
+  ]
+}
