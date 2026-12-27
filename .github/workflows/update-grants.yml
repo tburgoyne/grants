@@ -37,7 +37,7 @@ jobs:
         if: ${{ !cancelled() }}
         run: |
           git add index.html
-          if [ -f calls.json ]; then git add calls.json; fi
+          for f in calls.json checked-pages.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then
             echo "Nothing changed."
             exit 0
