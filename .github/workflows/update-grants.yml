@@ -6,9 +6,9 @@ on:
   workflow_dispatch:           # adds a "Run workflow" button
   push:
     paths:
-      - "grants/manual.csv"
-      - "grants/sources.json"
-      - "grants/update_grants.py"
+      - "manual.csv"
+      - "sources.json"
+      - "update_grants.py"
 
 permissions:
   contents: write              # save the updated page
@@ -30,13 +30,14 @@ jobs:
       - run: pip install requests==2.34.2 beautifulsoup4==4.15.0
 
       - name: Check funder websites
-        run: python grants/update_grants.py
+        run: python update_grants.py
 
       - name: Save the updated page
         id: save
         if: ${{ !cancelled() }}
         run: |
-          git add grants/index.html grants/calls.json
+          git add index.html
+          if [ -f calls.json ]; then git add calls.json; fi
           if git diff --cached --quiet; then
             echo "Nothing changed."
             exit 0
@@ -54,4 +55,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" \
-            || echo "::notice::Could not request a Pages rebuild. If the live page does not update, see grants/README.md."
+            || echo "::notice::Could not request a Pages rebuild. If the live page does not update, see README.md."
