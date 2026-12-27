@@ -42,6 +42,7 @@ OTHER = r"publication date|interviews?|short-?list\w*|decisions?|outcomes?|notif
 LABEL = re.compile(rf"(?P<close>{CLOSE})|(?P<open>{OPEN})|(?P<other>{OTHER})", re.I)
 ROLLING = re.compile(r"closing date:?\s*(?:open\s*[-–—]?\s*)?\(?no (?:closing|fixed|set) (?:date|deadline)", re.I)
 MONEY = r"[£€]\s?\d+(?:,\d{3})*(?:\.\d+)?(?:\s?(?:million|billion|m|bn|k)\b)?"
+NOT_A_CALL = re.compile(r"\btimeframe|ethics review|\bresults?\b|\bguidance\b|\bterms and conditions\b|\bpolicy on\b", re.I)
 GRANTISH = re.compile(r"\bgrants?\b|fellowship|studentship|funding (?:call|opportunit|round|scheme|award)|"
                       r"research (?:award|call|funding|project)|call for|\bprizes?\b|\bph\.?d\b", re.I)
 
@@ -98,6 +99,8 @@ def find_amount(text):
 
 def read_call(name, link, text):
     """Turn one block of text into a call, or None if it has no live deadline."""
+    if NOT_A_CALL.search(name):
+        return None
     closes, opens = labelled_dates(text)
     live = sorted(d for d in closes if d >= TODAY)
     rolling = not closes and bool(ROLLING.search(text))
@@ -118,6 +121,14 @@ def read_call(name, link, text):
 
 class Blocked(Exception):
     pass
+
+
+class Moved(Exception):
+    """The address now leads to a different website."""
+
+    def __init__(self, url):
+        super().__init__(f"redirected to another website ({host(url)})")
+        self.url = url
 
 
 def host(url):
@@ -154,7 +165,7 @@ class Site:
                         raise Blocked(f"the site refused the visit ({r.status_code})")
                     r.raise_for_status()
                     if host(r.url) != self.host:
-                        raise ValueError("redirected to another website")
+                        raise Moved(r.url)
                     if "html" not in r.headers.get("Content-Type", "html"):
                         raise ValueError("not a web page")
                     body = b""
@@ -295,6 +306,18 @@ def unread(text):
 def crawl_site(cfg, delay):
     """Search a site for grant pages, most promising links first."""
     site = Site(cfg["start"][0], delay)
+    try:
+        site.get(cfg["start"][0])
+    except Moved as err:
+        # Follow a funder to its new address, but only if the name is recognisably theirs.
+        if cfg["id"].split("-")[0] not in host(err.url):
+            raise
+        cfg = {**cfg, "start": [err.url]}
+        site = Site(err.url, delay)
+    except Blocked:
+        raise
+    except Exception:
+        pass        # the loop below tries the other starting addresses
     queue, queued, calls, errors, pages, n, log = [], set(), {}, [], 0, 0, []
     for u in cfg["start"]:
         heapq.heappush(queue, (-9, n, 0, u)); queued.add(u); n += 1
@@ -462,7 +485,7 @@ def merge(funders, results, old, manual):
     for f in funders:
         fid, prev = f["id"], old.get(f["id"], {})
         got = results[fid]
-        before = [c for c in prev.get("found", []) if live(c)]
+        before = [c for c in prev.get("found", []) if live(c) and not NOT_A_CALL.search(c["call"])]
         if isinstance(got, Exception):
             found, last_ok, state, msg = before, prev.get("last_ok", ""), "blocked" if isinstance(got, Blocked) else "failed", str(got) or type(got).__name__
         else:
