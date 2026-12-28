@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "funders": {
   "mrc": {
    "state": "ok",
    "message": "126 listings read",
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "found": [
     {
      "call": "Expression of interest: Gambling data observatory pathfinder sandpit",
@@ -13,8 +13,10 @@
      "deadline": "2027-02-25",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £4,000,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "UK Korea collaboration: Engineering biology for precision therapeutic delivery to the brain",
@@ -23,8 +25,10 @@
      "deadline": "2027-04-20",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "UK–Japan Collaboration: Engineering Biology for precision CNS therapeutics",
@@ -33,8 +37,10 @@
      "deadline": "2027-03-23",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Pre-announcement: improving multimodal stratification of brain disorders",
@@ -43,8 +49,10 @@
      "deadline": "2027-03-09",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £435,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Doctoral focal award: UKRI venture doctorates: full stage",
@@ -53,8 +61,10 @@
      "deadline": "2027-03-16",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "£25,000,000 total fund",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "UKRI R&D Missions Accelerator Programme: improving justice pathways for victim survivors of VAWG",
@@ -63,8 +73,10 @@
      "deadline": "2027-03-04",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £3,600,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Pre-announcement: UKRI Translation: Proof of Concept 2027",
@@ -73,8 +85,10 @@
      "deadline": "2027-03-11",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "UKRI translation: MRC proof of concept: stage one",
@@ -83,8 +97,10 @@
      "deadline": "2027-03-17",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Gambling harms research and innovation partnerships: phase two",
@@ -93,8 +109,10 @@
      "deadline": "2027-04-29",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £5,000,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Sector transition: UKRI policy fellowships 2027",
@@ -103,8 +121,10 @@
      "deadline": "2027-02-16",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "UKRI Translation: MRC Impact Acceleration Awards",
@@ -113,8 +133,10 @@
      "deadline": "2027-03-10",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "UKRI translation: MRC proof of concept: stage two",
@@ -123,8 +145,10 @@
      "deadline": "2027-03-03",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "£10,000,000 total fund",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Wearables and observables: Understanding home learning environment",
@@ -133,8 +157,10 @@
      "deadline": "2027-01-19",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "£3,570,000 total fund",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Professional doctorate: clinical research training fellowship",
@@ -143,8 +169,10 @@
      "deadline": "2027-01-13",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Invite only: Chemical, biological, radiological and nuclear (CBRN) medical countermeasures R&D",
@@ -153,8 +181,10 @@
      "deadline": "2027-01-20",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Early independence: clinician scientist fellowship",
@@ -163,8 +193,10 @@
      "deadline": "2027-01-13",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "MRC: partnership grant: applicant-led",
@@ -173,8 +205,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "MRC: new investigator research grant: applicant-led",
@@ -183,8 +217,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "MRC: research grant: applicant-led",
@@ -193,8 +229,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Capacity building: clinical research training fellowship",
@@ -203,8 +241,10 @@
      "deadline": "2027-01-13",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Experimental medicine: invited stage two application",
@@ -213,8 +253,10 @@
      "deadline": "2027-02-24",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Experimental medicine stage one",
@@ -223,8 +265,10 @@
      "deadline": "2027-04-14",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Experimental medicine to define mechanisms of gambling disorder: stage one",
@@ -233,8 +277,10 @@
      "deadline": "2027-04-14",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £3,000,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Centres of Excellence for Regulatory Science and Innovation",
@@ -243,8 +289,10 @@
      "deadline": "2027-01-12",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "£20,000,000 total fund",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Small molecule high throughput screen using AstraZeneca facilities",
@@ -253,8 +301,10 @@
      "deadline": "2027-09-08",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £270,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "MRC Centre of Research Excellence: round five: outline application",
@@ -263,8 +313,10 @@
      "deadline": "2027-02-03",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £26,250,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Daphne Jackson Trust fellowship",
@@ -273,8 +325,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Using the ‘Our Future Health’ data resource for research",
@@ -283,8 +337,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "£1,000,000 total fund",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Isambard-AI and Zenith AIRR supercomputers: Gateway route",
@@ -293,8 +349,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Isambard-AI and Zenith AIRR supercomputers: Rapid Access route",
@@ -303,8 +361,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Collaborate with researchers in Norway",
@@ -313,8 +373,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Collaborate with the functional genomics screening laboratory",
@@ -323,8 +385,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Collaborate with researchers in Luxembourg",
@@ -333,8 +397,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Researching ME/CFS: priority area",
@@ -343,8 +409,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Collaborate with researchers in Brazil",
@@ -353,41 +421,13 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     }
    ],
    "calls": [
-    {
-     "call": "Capacity building: clinical research training fellowship",
-     "link": "https://www.ukri.org/opportunity/capacity-building-clinical-research-training-fellowship/",
-     "opens": "2026-10-21",
-     "deadline": "2027-01-13",
-     "rolling": false,
-     "several": false,
-     "amount": "",
-     "seen": "2026-12-27"
-    },
-    {
-     "call": "Early independence: clinician scientist fellowship",
-     "link": "https://www.ukri.org/opportunity/early-independence-clinician-scientist-fellowship/",
-     "opens": "2026-10-21",
-     "deadline": "2027-01-13",
-     "rolling": false,
-     "several": false,
-     "amount": "",
-     "seen": "2026-12-27"
-    },
-    {
-     "call": "Professional doctorate: clinical research training fellowship",
-     "link": "https://www.ukri.org/opportunity/professional-doctorate-clinical-research-training-fellowship/",
-     "opens": "2026-10-21",
-     "deadline": "2027-01-13",
-     "rolling": false,
-     "several": false,
-     "amount": "",
-     "seen": "2026-12-27"
-    },
     {
      "call": "MRC Centre of Research Excellence: round five: outline application",
      "link": "https://www.ukri.org/opportunity/mrc-centre-of-research-excellence-round-five/",
@@ -395,8 +435,10 @@
      "deadline": "2027-02-03",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £26,250,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "UKRI translation: MRC proof of concept: stage two",
@@ -405,8 +447,10 @@
      "deadline": "2027-03-03",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "£10,000,000 total fund",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Pre-announcement: UKRI Translation: Proof of Concept 2027",
@@ -415,8 +459,10 @@
      "deadline": "2027-03-11",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "UKRI translation: MRC proof of concept: stage one",
@@ -425,8 +471,10 @@
      "deadline": "2027-03-17",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Experimental medicine stage one",
@@ -435,8 +483,10 @@
      "deadline": "2027-04-14",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Small molecule high throughput screen using AstraZeneca facilities",
@@ -445,8 +495,10 @@
      "deadline": "2027-09-08",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £270,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Collaborate with researchers in Brazil",
@@ -455,8 +507,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Collaborate with researchers in Luxembourg",
@@ -465,8 +519,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Collaborate with researchers in Norway",
@@ -475,8 +531,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Collaborate with the functional genomics screening laboratory",
@@ -485,8 +543,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Daphne Jackson Trust fellowship",
@@ -495,8 +555,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Isambard-AI and Zenith AIRR supercomputers: Gateway route",
@@ -505,8 +567,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Isambard-AI and Zenith AIRR supercomputers: Rapid Access route",
@@ -515,8 +579,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "MRC: new investigator research grant: applicant-led",
@@ -525,8 +591,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "MRC: partnership grant: applicant-led",
@@ -535,8 +603,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "MRC: research grant: applicant-led",
@@ -545,8 +615,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     }
    ],
    "hidden": [
@@ -557,8 +629,46 @@
      "deadline": "2027-01-12",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "£20,000,000 total fund",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
+    },
+    {
+     "call": "Capacity building: clinical research training fellowship",
+     "link": "https://www.ukri.org/opportunity/capacity-building-clinical-research-training-fellowship/",
+     "opens": "2026-10-21",
+     "deadline": "2027-01-13",
+     "rolling": false,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "",
+     "seen": "2026-12-28"
+    },
+    {
+     "call": "Early independence: clinician scientist fellowship",
+     "link": "https://www.ukri.org/opportunity/early-independence-clinician-scientist-fellowship/",
+     "opens": "2026-10-21",
+     "deadline": "2027-01-13",
+     "rolling": false,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "",
+     "seen": "2026-12-28"
+    },
+    {
+     "call": "Professional doctorate: clinical research training fellowship",
+     "link": "https://www.ukri.org/opportunity/professional-doctorate-clinical-research-training-fellowship/",
+     "opens": "2026-10-21",
+     "deadline": "2027-01-13",
+     "rolling": false,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "",
+     "seen": "2026-12-28"
     },
     {
      "call": "Wearables and observables: Understanding home learning environment",
@@ -567,8 +677,10 @@
      "deadline": "2027-01-19",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "£3,570,000 total fund",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Invite only: Chemical, biological, radiological and nuclear (CBRN) medical countermeasures R&D",
@@ -577,8 +689,10 @@
      "deadline": "2027-01-20",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Sector transition: UKRI policy fellowships 2027",
@@ -587,8 +701,10 @@
      "deadline": "2027-02-16",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Experimental medicine: invited stage two application",
@@ -597,8 +713,10 @@
      "deadline": "2027-02-24",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Expression of interest: Gambling data observatory pathfinder sandpit",
@@ -607,8 +725,10 @@
      "deadline": "2027-02-25",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £4,000,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "UKRI R&D Missions Accelerator Programme: improving justice pathways for victim survivors of VAWG",
@@ -617,8 +737,10 @@
      "deadline": "2027-03-04",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £3,600,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Pre-announcement: improving multimodal stratification of brain disorders",
@@ -627,8 +749,10 @@
      "deadline": "2027-03-09",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £435,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "UKRI Translation: MRC Impact Acceleration Awards",
@@ -637,8 +761,10 @@
      "deadline": "2027-03-10",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Doctoral focal award: UKRI venture doctorates: full stage",
@@ -647,8 +773,10 @@
      "deadline": "2027-03-16",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "£25,000,000 total fund",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "UK–Japan Collaboration: Engineering Biology for precision CNS therapeutics",
@@ -657,8 +785,10 @@
      "deadline": "2027-03-23",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Experimental medicine to define mechanisms of gambling disorder: stage one",
@@ -667,8 +797,10 @@
      "deadline": "2027-04-14",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £3,000,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "UK Korea collaboration: Engineering biology for precision therapeutic delivery to the brain",
@@ -677,8 +809,10 @@
      "deadline": "2027-04-20",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Gambling harms research and innovation partnerships: phase two",
@@ -687,8 +821,10 @@
      "deadline": "2027-04-29",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £5,000,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Researching ME/CFS: priority area",
@@ -697,8 +833,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Using the ‘Our Future Health’ data resource for research",
@@ -707,15 +845,17 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "£1,000,000 total fund",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     }
    ]
   },
   "bbsrc": {
    "state": "ok",
    "message": "126 listings read",
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "found": [
     {
      "call": "Expression of interest: Gambling data observatory pathfinder sandpit",
@@ -724,8 +864,10 @@
      "deadline": "2027-02-25",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £4,000,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Doctoral focal award: UKRI venture doctorates: full stage",
@@ -734,8 +876,10 @@
      "deadline": "2027-03-16",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "£25,000,000 total fund",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "UKRI R&D Missions Accelerator Programme: improving justice pathways for victim survivors of VAWG",
@@ -744,8 +888,10 @@
      "deadline": "2027-03-04",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £3,600,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Pre-announcement: UKRI Translation: Proof of Concept 2027",
@@ -754,8 +900,10 @@
      "deadline": "2027-03-11",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Sector transition: UKRI policy fellowships 2027",
@@ -764,8 +912,10 @@
      "deadline": "2027-02-16",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Wearables and observables: Understanding home learning environment",
@@ -774,8 +924,10 @@
      "deadline": "2027-01-19",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "£3,570,000 total fund",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "2026 to 2027 strategic Longer and Larger (sLoLa): full stage",
@@ -784,8 +936,10 @@
      "deadline": "2027-02-09",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "International Travel Award Scheme for the Biological Sciences",
@@ -794,8 +948,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £3,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Advancing solutions for critical mineral production and recycling",
@@ -804,8 +960,10 @@
      "deadline": "2027-01-07",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £305,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Mid-range equipment for biosciences research: ALERT 2026",
@@ -814,8 +972,10 @@
      "deadline": "2027-01-14",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "£13,000,000 total fund",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Experimental medicine to define mechanisms of gambling disorder: stage one",
@@ -824,8 +984,10 @@
      "deadline": "2027-04-14",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £3,000,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "BBSRC Brazil pump-priming award (FAPPA)",
@@ -834,8 +996,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £35,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Connecting Culture Fund",
@@ -844,8 +1008,10 @@
      "deadline": "2027-09-30",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "£309,000 total fund",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Daphne Jackson Trust fellowship",
@@ -854,8 +1020,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "BBSRC standard research grant: applicant-led mode",
@@ -864,8 +1032,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £2,000,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "BBSRC new investigator award: applicant-led mode",
@@ -874,8 +1044,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £2,000,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Isambard-AI and Zenith AIRR supercomputers: Gateway route",
@@ -884,8 +1056,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Isambard-AI and Zenith AIRR supercomputers: Rapid Access route",
@@ -894,8 +1068,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Collaborate with researchers in Luxembourg",
@@ -904,8 +1080,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Collaborate with researchers in Brazil",
@@ -914,8 +1092,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "UKRI-SBE lead agency opportunity",
@@ -924,8 +1104,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £1,000,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Knowledge Transfer Partnership",
@@ -934,8 +1116,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     }
    ],
    "calls": [
@@ -946,8 +1130,10 @@
      "deadline": "2027-01-14",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "£13,000,000 total fund",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "2026 to 2027 strategic Longer and Larger (sLoLa): full stage",
@@ -956,8 +1142,10 @@
      "deadline": "2027-02-09",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Pre-announcement: UKRI Translation: Proof of Concept 2027",
@@ -966,8 +1154,10 @@
      "deadline": "2027-03-11",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "BBSRC Brazil pump-priming award (FAPPA)",
@@ -976,8 +1166,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £35,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "BBSRC new investigator award: applicant-led mode",
@@ -986,8 +1178,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £2,000,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "BBSRC standard research grant: applicant-led mode",
@@ -996,8 +1190,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £2,000,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Collaborate with researchers in Brazil",
@@ -1006,8 +1202,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Collaborate with researchers in Luxembourg",
@@ -1016,8 +1214,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Daphne Jackson Trust fellowship",
@@ -1026,8 +1226,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "International Travel Award Scheme for the Biological Sciences",
@@ -1036,8 +1238,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £3,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Isambard-AI and Zenith AIRR supercomputers: Gateway route",
@@ -1046,8 +1250,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Isambard-AI and Zenith AIRR supercomputers: Rapid Access route",
@@ -1056,8 +1262,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     }
    ],
    "hidden": [
@@ -1068,8 +1276,10 @@
      "deadline": "2027-01-07",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £305,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Wearables and observables: Understanding home learning environment",
@@ -1078,8 +1288,10 @@
      "deadline": "2027-01-19",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "£3,570,000 total fund",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Sector transition: UKRI policy fellowships 2027",
@@ -1088,8 +1300,10 @@
      "deadline": "2027-02-16",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Expression of interest: Gambling data observatory pathfinder sandpit",
@@ -1098,8 +1312,10 @@
      "deadline": "2027-02-25",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £4,000,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "UKRI R&D Missions Accelerator Programme: improving justice pathways for victim survivors of VAWG",
@@ -1108,8 +1324,10 @@
      "deadline": "2027-03-04",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £3,600,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Doctoral focal award: UKRI venture doctorates: full stage",
@@ -1118,8 +1336,10 @@
      "deadline": "2027-03-16",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "£25,000,000 total fund",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Experimental medicine to define mechanisms of gambling disorder: stage one",
@@ -1128,8 +1348,10 @@
      "deadline": "2027-04-14",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £3,000,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Connecting Culture Fund",
@@ -1138,8 +1360,10 @@
      "deadline": "2027-09-30",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "£309,000 total fund",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Knowledge Transfer Partnership",
@@ -1148,8 +1372,10 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "UKRI-SBE lead agency opportunity",
@@ -1158,15 +1384,17 @@
      "deadline": "",
      "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £1,000,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     }
    ]
   },
   "moorfields": {
    "state": "ok",
    "message": "40 pages read, 15 not available",
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "found": [
     {
      "call": "Changing policy and practice award",
@@ -1175,18 +1403,34 @@
      "deadline": "2027-01-17",
      "rolling": false,
      "several": false,
+     "later": true,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Springboard Awards",
      "link": "https://moorfieldseyecharity.org.uk/apply-for-a-grant/grant-funding-programmes/springboard-awards",
-     "opens": "",
+     "opens": "2026-12-04",
      "deadline": "2027-03-04",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £180,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
+    },
+    {
+     "call": "Conference Grants",
+     "link": "https://moorfieldseyecharity.org.uk/apply-for-a-grant/grant-funding-programmes/conference-grants",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "",
+     "seen": "2026-12-28"
     }
    ],
    "calls": [
@@ -1197,36 +1441,104 @@
      "deadline": "2027-01-17",
      "rolling": false,
      "several": false,
+     "later": true,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Springboard Awards",
      "link": "https://moorfieldseyecharity.org.uk/apply-for-a-grant/grant-funding-programmes/springboard-awards",
-     "opens": "",
+     "opens": "2026-12-04",
      "deadline": "2027-03-04",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £180,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
+    },
+    {
+     "call": "Conference Grants",
+     "link": "https://moorfieldseyecharity.org.uk/apply-for-a-grant/grant-funding-programmes/conference-grants",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "",
+     "seen": "2026-12-28"
     }
    ],
    "hidden": []
   },
   "fight-for-sight": {
-   "state": "none",
+   "state": "ok",
    "message": "26 pages read, 3 not available",
-   "last_ok": "2026-12-27",
-   "found": [],
-   "calls": [],
+   "last_ok": "2026-12-28",
+   "found": [
+    {
+     "call": "Small Grants",
+     "link": "https://www.fightforsight.org.uk/apply-for-funding/research-funding/current-funding-opportunities/small-grants/",
+     "opens": "2026-05-18",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "later": false,
+     "cutoffs": true,
+     "amount": "Up to £15,000",
+     "seen": "2026-12-28"
+    }
+   ],
+   "calls": [
+    {
+     "call": "Small Grants",
+     "link": "https://www.fightforsight.org.uk/apply-for-funding/research-funding/current-funding-opportunities/small-grants/",
+     "opens": "2026-05-18",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "later": false,
+     "cutoffs": true,
+     "amount": "Up to £15,000",
+     "seen": "2026-12-28"
+    }
+   ],
    "hidden": []
   },
   "gosh": {
-   "state": "none",
+   "state": "ok",
    "message": "39 pages read, 7 not available",
-   "last_ok": "2026-12-27",
-   "found": [],
-   "calls": [],
+   "last_ok": "2026-12-28",
+   "found": [
+    {
+     "call": "Research funding schemes",
+     "link": "https://www.gosh.org/apply-for-funding/research/research-funding-schemes/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "Up to £10 million",
+     "seen": "2026-12-28"
+    }
+   ],
+   "calls": [
+    {
+     "call": "Research funding schemes",
+     "link": "https://www.gosh.org/apply-for-funding/research/research-funding-schemes/",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "Up to £10 million",
+     "seen": "2026-12-28"
+    }
+   ],
    "hidden": []
   },
   "leverhulme": {
@@ -1238,11 +1550,85 @@
    "hidden": []
   },
   "rosetrees": {
-   "state": "none",
+   "state": "ok",
    "message": "23 pages read, 0 not available",
-   "last_ok": "2026-12-27",
-   "found": [],
-   "calls": [],
+   "last_ok": "2026-12-28",
+   "found": [
+    {
+     "call": "Rosetrees NEXT Award: 2027",
+     "link": "https://rosetrees.org.uk/next-reproductive-health/",
+     "opens": "2026-11-09",
+     "deadline": "2027-02-01",
+     "rolling": false,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "",
+     "seen": "2026-12-28"
+    },
+    {
+     "call": "Rosetrees Major Project Awards",
+     "link": "https://rosetrees.org.uk/project_awards/",
+     "opens": "2026-11-09",
+     "deadline": "2027-01-18",
+     "rolling": false,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "Up to £250,000",
+     "seen": "2026-12-28"
+    },
+    {
+     "call": "Rosetrees Seedcorn Awards",
+     "link": "https://rosetrees.org.uk/seedcorn-awards/",
+     "opens": "2027-02-01",
+     "deadline": "2027-04-05",
+     "rolling": false,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "Up to £20,000",
+     "seen": "2026-12-28"
+    }
+   ],
+   "calls": [
+    {
+     "call": "Rosetrees Major Project Awards",
+     "link": "https://rosetrees.org.uk/project_awards/",
+     "opens": "2026-11-09",
+     "deadline": "2027-01-18",
+     "rolling": false,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "Up to £250,000",
+     "seen": "2026-12-28"
+    },
+    {
+     "call": "Rosetrees NEXT Award: 2027",
+     "link": "https://rosetrees.org.uk/next-reproductive-health/",
+     "opens": "2026-11-09",
+     "deadline": "2027-02-01",
+     "rolling": false,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "",
+     "seen": "2026-12-28"
+    },
+    {
+     "call": "Rosetrees Seedcorn Awards",
+     "link": "https://rosetrees.org.uk/seedcorn-awards/",
+     "opens": "2027-02-01",
+     "deadline": "2027-04-05",
+     "rolling": false,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "Up to £20,000",
+     "seen": "2026-12-28"
+    }
+   ],
    "hidden": []
   },
   "nihr": {
@@ -1256,7 +1642,7 @@
   "parkinsons": {
    "state": "ok",
    "message": "40 pages read, 6 not available",
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "found": [
     {
      "call": "Project grants",
@@ -1265,8 +1651,22 @@
      "deadline": "2027-01-07",
      "rolling": false,
      "several": true,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £400,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
+    },
+    {
+     "call": "Grants for non-drug approaches",
+     "link": "https://www.parkinsons.org.uk/research/funding-grants/non-drug-approaches",
+     "opens": "2027-02-11",
+     "deadline": "2027-05-06",
+     "rolling": false,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "Up to £200,000",
+     "seen": "2026-12-28"
     },
     {
      "call": "Drug accelerator awards",
@@ -1275,8 +1675,10 @@
      "deadline": "2027-01-14",
      "rolling": false,
      "several": true,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     }
    ],
    "calls": [
@@ -1287,8 +1689,10 @@
      "deadline": "2027-01-07",
      "rolling": false,
      "several": true,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £400,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Drug accelerator awards",
@@ -1297,8 +1701,22 @@
      "deadline": "2027-01-14",
      "rolling": false,
      "several": true,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
+    },
+    {
+     "call": "Grants for non-drug approaches",
+     "link": "https://www.parkinsons.org.uk/research/funding-grants/non-drug-approaches",
+     "opens": "2027-02-11",
+     "deadline": "2027-05-06",
+     "rolling": false,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "Up to £200,000",
+     "seen": "2026-12-28"
     }
    ],
    "hidden": []
@@ -1306,7 +1724,7 @@
   "alzheimers": {
    "state": "ok",
    "message": "40 pages read, 1 not available",
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "found": [
     {
      "call": "Strategic funding call: Accelerating Translation in Non-Alzheimer's dementia",
@@ -1315,8 +1733,10 @@
      "deadline": "2027-01-08",
      "rolling": false,
      "several": false,
+     "later": true,
+     "cutoffs": false,
      "amount": "Up to £2million",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     }
    ],
    "calls": [
@@ -1327,8 +1747,10 @@
      "deadline": "2027-01-08",
      "rolling": false,
      "several": false,
+     "later": true,
+     "cutoffs": false,
      "amount": "Up to £2million",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     }
    ],
    "hidden": []
@@ -1336,7 +1758,7 @@
   "rbhh": {
    "state": "ok",
    "message": "8 pages read, 14 not available",
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "found": [
     {
      "call": "Research Fund Seed Grants",
@@ -1345,8 +1767,10 @@
      "deadline": "2027-02-28",
      "rolling": false,
      "several": false,
+     "later": true,
+     "cutoffs": false,
      "amount": "Up to £40,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     }
    ],
    "calls": [
@@ -1357,24 +1781,124 @@
      "deadline": "2027-02-28",
      "rolling": false,
      "several": false,
+     "later": true,
+     "cutoffs": false,
      "amount": "Up to £40,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     }
    ],
    "hidden": []
   },
   "wellcome": {
-   "state": "none",
+   "state": "ok",
    "message": "80 pages read, 0 not available",
-   "last_ok": "2026-12-27",
-   "found": [],
-   "calls": [],
+   "last_ok": "2026-12-28",
+   "found": [
+    {
+     "call": "Wellcome Early-Career Awards",
+     "link": "https://wellcome.org/research-funding/schemes/wellcome-early-career-awards",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "Up to £400,000",
+     "seen": "2026-12-28"
+    },
+    {
+     "call": "Wellcome Career Development Awards",
+     "link": "https://wellcome.org/research-funding/schemes/wellcome-career-development-awards",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "",
+     "seen": "2026-12-28"
+    },
+    {
+     "call": "Wellcome Discovery Awards",
+     "link": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "",
+     "seen": "2026-12-28"
+    },
+    {
+     "call": "Stages of application Show",
+     "link": "https://wellcome.org/research-funding/schemes/research-enrichment-public-engagement",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "",
+     "seen": "2026-12-28"
+    }
+   ],
+   "calls": [
+    {
+     "call": "Stages of application Show",
+     "link": "https://wellcome.org/research-funding/schemes/research-enrichment-public-engagement",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "",
+     "seen": "2026-12-28"
+    },
+    {
+     "call": "Wellcome Career Development Awards",
+     "link": "https://wellcome.org/research-funding/schemes/wellcome-career-development-awards",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "",
+     "seen": "2026-12-28"
+    },
+    {
+     "call": "Wellcome Discovery Awards",
+     "link": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "",
+     "seen": "2026-12-28"
+    },
+    {
+     "call": "Wellcome Early-Career Awards",
+     "link": "https://wellcome.org/research-funding/schemes/wellcome-early-career-awards",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "later": false,
+     "cutoffs": false,
+     "amount": "Up to £400,000",
+     "seen": "2026-12-28"
+    }
+   ],
    "hidden": []
   },
   "retina-uk": {
    "state": "none",
    "message": "37 pages read, 3 not available",
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "found": [],
    "calls": [],
    "hidden": []
@@ -1382,7 +1906,7 @@
   "macular-society": {
    "state": "ok",
    "message": "40 pages read, 0 not available",
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "found": [
     {
      "call": "Travel grants",
@@ -1391,8 +1915,10 @@
      "deadline": "2027-02-19",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £2,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     }
    ],
    "calls": [
@@ -1403,16 +1929,18 @@
      "deadline": "2027-02-19",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to £2,000",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     }
    ],
    "hidden": []
   },
   "erc": {
    "state": "ok",
-   "message": "40 pages read, 2 not available",
-   "last_ok": "2026-12-27",
+   "message": "40 pages read, 9 not available",
+   "last_ok": "2026-12-28",
    "found": [
     {
      "call": "Advanced Grant",
@@ -1421,18 +1949,22 @@
      "deadline": "2027-08-26",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to € 2.5 million",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Proof of Concept",
      "link": "https://erc.europa.eu/apply-grant/proof-concept",
      "opens": "",
-     "deadline": "2027-03-10",
-     "rolling": false,
+     "deadline": "",
+     "rolling": true,
      "several": false,
+     "later": false,
+     "cutoffs": true,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Consolidator Grant",
@@ -1441,8 +1973,10 @@
      "deadline": "2027-01-12",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to €2 million",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Synergy Grant",
@@ -1451,8 +1985,10 @@
      "deadline": "2027-05-11",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to € 10 million",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     }
    ],
    "calls": [
@@ -1463,18 +1999,10 @@
      "deadline": "2027-01-12",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to €2 million",
-     "seen": "2026-12-27"
-    },
-    {
-     "call": "Proof of Concept",
-     "link": "https://erc.europa.eu/apply-grant/proof-concept",
-     "opens": "",
-     "deadline": "2027-03-10",
-     "rolling": false,
-     "several": false,
-     "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Synergy Grant",
@@ -1483,8 +2011,10 @@
      "deadline": "2027-05-11",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to € 10 million",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     },
     {
      "call": "Advanced Grant",
@@ -1493,8 +2023,22 @@
      "deadline": "2027-08-26",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "Up to € 2.5 million",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
+    },
+    {
+     "call": "Proof of Concept",
+     "link": "https://erc.europa.eu/apply-grant/proof-concept",
+     "opens": "",
+     "deadline": "",
+     "rolling": true,
+     "several": false,
+     "later": false,
+     "cutoffs": true,
+     "amount": "",
+     "seen": "2026-12-28"
     }
    ],
    "hidden": []
@@ -1509,8 +2053,8 @@
   },
   "royal-society": {
    "state": "ok",
-   "message": "40 pages read, 14 not available",
-   "last_ok": "2026-12-27",
+   "message": "6 pages read, 39 not available",
+   "last_ok": "2026-12-28",
    "found": [
     {
      "call": "Royal Society Wolfson Fellowship",
@@ -1519,8 +2063,10 @@
      "deadline": "2027-02-10",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     }
    ],
    "calls": [
@@ -1531,8 +2077,10 @@
      "deadline": "2027-02-10",
      "rolling": false,
      "several": false,
+     "later": false,
+     "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-27"
+     "seen": "2026-12-28"
     }
    ],
    "hidden": []
@@ -1540,9 +2088,21 @@
   "asthma-lung-uk": {
    "state": "none",
    "message": "34 pages read, 3 not available",
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "found": [],
-   "calls": [],
+   "calls": [
+    {
+     "call": "Current grant schemes (year not stated on the site)",
+     "opens": "",
+     "deadline": "2027-01-25",
+     "amount": "",
+     "link": "https://www.asthmaandlung.org.uk/information-researchers/current-funding-opportunities",
+     "manual": true,
+     "rolling": false,
+     "several": false,
+     "seen": "2026-12-28"
+    }
+   ],
    "hidden": []
   }
  }
