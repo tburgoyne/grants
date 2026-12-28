@@ -32,19 +32,23 @@ MONTHS = {m: i for i, m in enumerate(
 MON = (r"(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|"
        r"sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\b\.?")
 DATE = re.compile(
-    rf"\b(?P<d1>\d{{1,2}})(?:st|nd|rd|th)?\s+(?:of\s+)?(?P<m1>{MON}),?\s+(?P<y1>20\d\d)\b"
+    rf"\b(?P<d1>\d{{1,2}})(?:st|nd|rd|th)?\s+(?:of\s+)?(?P<m1>{MON})(?:,?\s+\d{{1,2}}(?:[:.]\d\d)?\s*(?:am|pm|noon))?,?\s+(?P<y1>20\d\d)\b"
     rf"|\b(?P<m2>{MON})\s+(?P<d2>\d{{1,2}})(?:st|nd|rd|th)?,?\s+(?P<y2>20\d\d)\b"
     r"|\b(?P<y3>20\d\d)-(?P<m3>\d\d)-(?P<d3>\d\d)\b"
     r"|\b(?P<d4>\d{1,2})/(?P<m4>\d{1,2})/(?P<y4>20\d\d)\b", re.I)
 CLOSE = r"closing dates?|application deadlines?|deadlines?|clos(?:es|ing)\b|applications? close|submit(?:ted)? by"
-OPEN = r"opening dates?|open dates?|opens\b|applications? open|open(?:ing)? (?:on|from)\b|launch(?:es)? on|launch date"
+OPEN = r"(?:submissions?|applications?) opening|opened:|opening dates?|open dates?|opens\b|applications? open|open(?:ing)? (?:on|from)\b|launch(?:es)? on|launch date"
 OTHER = r"publication date|interviews?|short-?list\w*|decisions?|outcomes?|notification|start date|awards? start|webinars?|panel meet\w*"
 LABEL = re.compile(rf"(?P<close>{CLOSE})|(?P<open>{OPEN})|(?P<other>{OTHER})", re.I)
-ROLLING = re.compile(r"closing date:?\s*(?:open\s*[-–—]?\s*)?\(?no (?:closing|fixed|set) (?:date|deadline)", re.I)
+NO_DEADLINE = re.compile(r"closing date:?\s*(?:open\s*[-–—]?\s*)?\(?no (?:closing|fixed|set) (?:date|deadline)|"
+                         r"there (?:are|is) no (?:application )?deadlines?\b|\bapply (?:at )?any ?time\b|"
+                         r"applications? (?:can|may) be submitted at any ?time", re.I)
+ROLLING = re.compile(r"\brolling applications\b|applications (?:are )?(?:accepted|considered|reviewed) on a rolling", re.I)
+CLOSED = re.compile(r"\b(?:scheme|call|fund|round) (?:is|has) (?:now )?(?:been )?closed\b", re.I)
 MONEY = r"[£€]\s?\d+(?:,\d{3})*(?:\.\d+)?(?:\s?(?:million|billion|m|bn|k)\b)?"
-NOT_A_CALL = re.compile(r"\btimeframe|ethics review|\bresults?\b|\bguidance\b|\bterms and conditions\b|\bpolicy on\b", re.I)
+NOT_A_CALL = re.compile(r"\(closed|\btimeframe|ethics review|\bresults?\b|\bguidance\b|\bterms and conditions\b|\bpolicy on\b", re.I)
 GRANTISH = re.compile(r"\bgrants?\b|fellowship|studentship|funding (?:call|opportunit|round|scheme|award)|"
-                      r"research (?:award|call|funding|project)|call for|\bprizes?\b|\bph\.?d\b", re.I)
+                      r"\bawards?\b|research (?:award|call|funding|project)|call for|\bprizes?\b|\bph\.?d\b", re.I)
 
 
 def tidy(s):
@@ -103,17 +107,22 @@ def read_call(name, link, text):
         return None
     closes, opens = labelled_dates(text)
     live = sorted(d for d in closes if d >= TODAY)
-    rolling = not closes and bool(ROLLING.search(text))
+    rolling = bool(NO_DEADLINE.search(text) or (not closes and ROLLING.search(text))) and not CLOSED.search(text)
+    if rolling:
+        live = []
     if not live and not rolling:
         return None
     deadline = live[0] if live else None
-    opening = next(iter(opens)) if len(opens) == 1 else None
-    if opening and deadline and opening > deadline:
-        opening = None
+    # With several rounds or stages, use the opening date that belongs to this deadline.
+    opens = {d for d in opens if not deadline or d <= deadline}
+    opening = max(opens) if opens and (deadline or len(opens) == 1) else None
+    # A deadline that passed recently suggests this one is a second stage.
+    later = bool(deadline) and any(TODAY - timedelta(days=150) <= d < TODAY for d in closes)
+    cutoffs = rolling and bool(re.search(r"\bcut-?\s?offs?\b", text, re.I))
     return {"call": name[:200], "link": link,
             "opens": opening.isoformat() if opening else "",
             "deadline": deadline.isoformat() if deadline else "",
-            "rolling": rolling, "several": len(live) > 1,
+            "rolling": rolling, "several": len(live) > 1, "later": later, "cutoffs": cutoffs,
             "amount": find_amount(text), "seen": TODAY.isoformat()}
 
 
@@ -286,7 +295,7 @@ GOOD = [(r"funding[- ]opportunit|open[- ]calls?|current[- ]calls?|grant[- ]round
         (r"\bgrants?\b|fellowship|studentship|research[- ]funding|apply[- ]for", 4),
         (r"for[- ]researchers|researchers|funding|awards?", 2), (r"research", 1)]
 BAD = re.compile(r"fundrais|donat|\bevents?\b|/news|blog|\bshop\b|volunteer|legac|privacy|cookie|login|sign-?in|"
-                 r"vacanc|jobs?\b|careers\b|\bpress\b|stories|past-|previous|awarded|mailto:|tel:|"
+                 r"vacanc|jobs?\b|careers\b|\bpress\b|stories|past-|previous|awarded|-closed\b|/articles?/|mailto:|tel:|"
                  r"\.(?:pdf|docx?|xlsx?|jpe?g|png|zip)$", re.I)
 
 
@@ -504,7 +513,7 @@ def merge(funders, results, old, manual):
                 for c in hits:
                     c.update({k: m[k] for k in ("call", "opens", "deadline", "amount") if m[k]}, manual=True)
                     if m["deadline"]:
-                        c.update(rolling=False, several=False)
+                        c.update(rolling=False, several=False, later=False)
             elif m["call"]:
                 shown.append({**{k: m[k] for k in ("call", "opens", "deadline", "amount", "link")},
                               "manual": True, "rolling": False, "several": False, "seen": TODAY.isoformat()})
@@ -540,7 +549,36 @@ select{width:100%;min-height:48px;padding:0 12px;font:inherit;color:var(--ink);b
 .next a,.hid a{display:block;padding:11px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
 .next b,.hid b{display:block;font-weight:600}.next span,.hid span{color:var(--mute);font-size:.95rem}
 select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+nav i{display:none}
 footer{padding-top:20px;padding-bottom:calc(32px + env(safe-area-inset-bottom));color:var(--mute);font-size:.9rem}
+/* Computer screens: funders down the left, one row per call. */
+@media(min-width:960px){
+html{scroll-padding-top:12px}
+body{display:grid;grid-template-columns:220px minmax(0,1fr);column-gap:40px;max-width:1360px;margin:auto;padding:0 32px;font-size:1rem}
+header,main,footer{max-width:none;margin:0;padding-left:0;padding-right:0}
+header{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) 340px;column-gap:40px;padding-top:36px}
+header p{max-width:62ch}#picker{margin:0 0 16px}#next{grid-column:1/-1}
+.next{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:24px;border-top:0}
+.next li{border-top:1px solid var(--line)}.next a{border-bottom:0;padding:10px 0 14px}
+nav{align-self:start;display:block;max-height:100vh;overflow:auto;border:0;padding:24px 0}
+nav a{min-height:36px;padding:5px 10px;border:0;border-radius:8px;background:none;justify-content:space-between;gap:8px}
+nav i{display:block;font-style:normal;color:var(--mute)}
+nav a:hover,.next a:hover b,.hid a:hover b{color:var(--acc)}nav a:hover{background:var(--card)}
+main{padding-top:24px}section{padding:0 0 32px}
+article{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr) 150px;column-gap:28px;align-items:center;margin:0;padding:14px 18px;border-radius:0}
+article+article{border-top:0}
+h3{margin:0}dl{grid-template-columns:minmax(0,7fr) minmax(0,8fr) minmax(0,9fr);margin:0;gap:4px 20px;align-items:start}
+.w{grid-column:auto}.x{grid-column:1/-1;order:1}.x dt,.x dd,.x small{display:inline}.x dt{margin-right:8px}
+.go{min-height:40px;font-size:.95rem;text-align:center}.go:hover{filter:brightness(1.12)}
+summary{width:fit-content}
+.hid{columns:3;column-gap:32px;border-top:0}.hid li{break-inside:avoid}
+footer{grid-column:2}
+}
+@media(min-width:960px) and (max-width:1199px){
+body{grid-template-columns:170px minmax(0,1fr);column-gap:24px;padding:0 24px}
+article{grid-template-columns:minmax(0,4fr) minmax(0,7fr) 104px;column-gap:18px;padding:14px}
+.hid{columns:2}
+}
 """
 # Between daily updates, the phone hides anything that has since closed and counts the days left.
 JS = """
@@ -571,7 +609,8 @@ function show(){
   $('details[data-regular]').forEach(d=>d.hidden=!!m);
   $('main section').forEach(s=>{
     const off=!!m&&!s.querySelector('[data-call]:not([hidden])');
-    s.hidden=off;document.querySelector('nav a[href="#'+s.id+'"]').hidden=off;
+    const a=document.querySelector('nav a[href="#'+s.id+'"]');
+    s.hidden=off;a.hidden=off;a.querySelector('i').textContent=$('[data-call]:not([hidden])',s).length||'';
   });
   let n=0;
   $('.next li').forEach(li=>{
@@ -604,21 +643,23 @@ def article(c, short, anchor=""):
     opens = nice(c["opens"]) if c.get("opens") else TC
     if c.get("deadline"):
         close = nice(c["deadline"]) + '<small class="left"></small>'
-        if c.get("several"):
+        if c.get("later"):
+            close += "<small>An earlier deadline has passed, so this may be for invited applicants only</small>"
+        elif c.get("several"):
             close += "<small>Page lists more than one deadline; this is the next</small>"
     else:
-        close = "No closing date" if c.get("rolling") else TC
+        close = "Rolling, with cut-off dates" if c.get("cutoffs") else "No closing date" if c.get("rolling") else TC
     award = esc(c["amount"]) if c.get("amount") else TC if c.get("scheme") or c.get("manual") else "See call page"
     if c.get("scheme") and c.get("amount"):
         award += " <small>(unchecked)</small>"
     rows = f"<div><dt>Opens</dt><dd>{opens}</dd></div><div><dt>Deadline</dt><dd>{close}</dd></div>"
     if c.get("usual"):
-        rows += f'<div class="w"><dt>Usual timing</dt><dd>{esc(c["usual"])} <small>(unchecked)</small></dd></div>'
+        rows += f'<div class="w x"><dt>Usual timing</dt><dd>{esc(c["usual"])} <small>(unchecked)</small></dd></div>'
     rows += f'<div class="w"><dt>Award</dt><dd>{award}</dd></div>'
     if c.get("manual"):
-        rows += '<div class="w"><small>Entered by hand</small></div>'
+        rows += '<div class="w x"><small>Entered by hand</small></div>'
     elif c.get("seen") and c["seen"] != TODAY.isoformat():
-        rows += f'<div class="w"><small>Last seen on the funder site {nice(c["seen"])}</small></div>'
+        rows += f'<div class="w x"><small>Last seen on the funder site {nice(c["seen"])}</small></div>'
     link = c.get("link", "")
     go = (f'<a class="go" href="{esc(link)}" target="_blank" rel="noopener" aria-label="'
           f'{esc(c["call"] + ", " + short)}">{"Find on funder site" if c.get("scheme") else "View call"}</a>'
@@ -669,9 +710,9 @@ def render(funders, data):
                      ((TODAY.year + (TODAY.month - 1 + k) // 12, (TODAY.month - 1 + k) % 12 + 1) for k in range(12)))
     missing = [f["short"] for f in funders if not data[f["id"]]["calls"]]
     missing = f'Not included, as no dates are known: {", ".join(missing)}.' if missing else ""
-    top = f"""<div id="picker" hidden><label for="month">Show calls open in</label>
-<select id="month"><option value="">Any month</option>{months}</select><p id="count" role="status" data-missing="{esc(missing)}" hidden></p></div>
-<h2 id="soon">Next deadlines</h2><p id="nosoon" hidden>No known deadlines.</p><ul class="next">{top}</ul>"""
+    picker = f"""<div id="picker" hidden><label for="month">Show calls open in</label>
+<select id="month"><option value="">Any month</option>{months}</select><p id="count" role="status" data-missing="{esc(missing)}" hidden></p></div>"""
+    top = f"""<div id="next"><h2 id="soon">Next deadlines</h2><p id="nosoon" hidden>No known deadlines.</p><ul class="next">{top}</ul></div>"""
     off = {(c["link"] or c["call"]): c for f in funders for c in data[f["id"]].get("hidden", [])}
     hidden = ""
     if off:
@@ -679,11 +720,11 @@ def render(funders, data):
                         f'<span>{"Closes " + nice(c["deadline"]) if c["deadline"] else "No closing date"}</span></a></li>'
                         for c in sorted(off.values(), key=lambda c: c["deadline"] or "9999"))
         hidden = f'<details class="off"><summary>{len(off)} calls hidden as not relevant</summary><ul class="hid">{items}</ul></details>'
-    nav = "".join(f'<a href="#{f["id"]}">{esc(f["short"])}</a>' for f in funders)
+    nav = "".join(f'<a href="#{f["id"]}">{esc(f["short"])}<i>{len(data[f["id"]]["calls"]) or ""}</i></a>' for f in funders)
     return f"""<!DOCTYPE html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Grant calls</title><style>{CSS}</style></head><body>
-<header><h1>Grant calls</h1><p>Updated {nice(TODAY.isoformat())}. Dates are read automatically and can be wrong or incomplete. Confirm them with the funder.</p>{top}</header>
+<header><div><h1>Grant calls</h1><p>Updated {nice(TODAY.isoformat())}. Dates are read automatically and can be wrong or incomplete. Confirm them with the funder.</p></div>{picker}{top}</header>
 <nav aria-label="Jump to funder">{nav}</nav><main>{body}{hidden}</main>
 <footer>“To confirm” means no clearly labelled date or amount was found.</footer>
 <script>{JS}</script></body></html>

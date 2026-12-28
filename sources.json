@@ -36,7 +36,14 @@
     "batteries",
     "maritime",
     "fusion energy",
-    "transport"
+    "transport",
+    "clinician*",
+    "clinical scientist*",
+    "clinical research training",
+    "clinical lecturer*",
+    "clinical academic*",
+    "clinical fellow*",
+    "professional doctorate"
   ],
   "keep_words": [
     "eye",
@@ -53,7 +60,8 @@
     "mitochondria*",
     "organelle*",
     "membrane*",
-    "cell biology"
+    "cell biology",
+    "non-clinical"
   ],
   "listings": {
     "ukri": {
@@ -447,12 +455,6 @@
           "call": "Springboard",
           "usual": "Traditionally once a year",
           "amount": "Up to £125,000 over 2 years",
-          "link": "https://acmedsci.ac.uk/"
-        },
-        {
-          "call": "Starter Grants for Clinical Lecturers",
-          "usual": "",
-          "amount": "Up to £30,000",
           "link": "https://acmedsci.ac.uk/"
         }
       ]
