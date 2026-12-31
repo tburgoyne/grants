@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "funders": {
   "mrc": {
    "state": "ok",
    "message": "126 listings read",
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "found": [
     {
      "call": "Expression of interest: Gambling data observatory pathfinder sandpit",
@@ -16,7 +16,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £4,000,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "UK Korea collaboration: Engineering biology for precision therapeutic delivery to the brain",
@@ -28,7 +28,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "UK–Japan Collaboration: Engineering Biology for precision CNS therapeutics",
@@ -40,7 +40,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Pre-announcement: improving multimodal stratification of brain disorders",
@@ -52,7 +52,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £435,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Doctoral focal award: UKRI venture doctorates: full stage",
@@ -64,7 +64,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "£25,000,000 total fund",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "UKRI R&D Missions Accelerator Programme: improving justice pathways for victim survivors of VAWG",
@@ -76,7 +76,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £3,600,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Pre-announcement: UKRI Translation: Proof of Concept 2027",
@@ -88,7 +88,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "UKRI translation: MRC proof of concept: stage one",
@@ -100,7 +100,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Gambling harms research and innovation partnerships: phase two",
@@ -112,7 +112,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £5,000,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Sector transition: UKRI policy fellowships 2027",
@@ -124,7 +124,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "UKRI Translation: MRC Impact Acceleration Awards",
@@ -136,7 +136,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "UKRI translation: MRC proof of concept: stage two",
@@ -148,7 +148,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "£10,000,000 total fund",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Wearables and observables: Understanding home learning environment",
@@ -160,7 +160,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "£3,570,000 total fund",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Professional doctorate: clinical research training fellowship",
@@ -172,7 +172,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Invite only: Chemical, biological, radiological and nuclear (CBRN) medical countermeasures R&D",
@@ -184,7 +184,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Early independence: clinician scientist fellowship",
@@ -196,7 +196,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "MRC: partnership grant: applicant-led",
@@ -208,7 +208,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "MRC: new investigator research grant: applicant-led",
@@ -220,7 +220,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "MRC: research grant: applicant-led",
@@ -232,7 +232,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Capacity building: clinical research training fellowship",
@@ -244,7 +244,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Experimental medicine: invited stage two application",
@@ -256,7 +256,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Experimental medicine stage one",
@@ -268,7 +268,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Experimental medicine to define mechanisms of gambling disorder: stage one",
@@ -280,7 +280,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £3,000,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Centres of Excellence for Regulatory Science and Innovation",
@@ -292,7 +292,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "£20,000,000 total fund",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Small molecule high throughput screen using AstraZeneca facilities",
@@ -304,7 +304,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £270,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "MRC Centre of Research Excellence: round five: outline application",
@@ -316,7 +316,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £26,250,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Daphne Jackson Trust fellowship",
@@ -328,7 +328,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Using the ‘Our Future Health’ data resource for research",
@@ -340,7 +340,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "£1,000,000 total fund",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Isambard-AI and Zenith AIRR supercomputers: Gateway route",
@@ -352,7 +352,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Isambard-AI and Zenith AIRR supercomputers: Rapid Access route",
@@ -364,7 +364,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Collaborate with researchers in Norway",
@@ -376,7 +376,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Collaborate with the functional genomics screening laboratory",
@@ -388,7 +388,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Collaborate with researchers in Luxembourg",
@@ -400,7 +400,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Researching ME/CFS: priority area",
@@ -412,7 +412,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Collaborate with researchers in Brazil",
@@ -424,7 +424,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "calls": [
@@ -438,7 +438,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £26,250,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "UKRI translation: MRC proof of concept: stage two",
@@ -450,7 +450,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "£10,000,000 total fund",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Pre-announcement: UKRI Translation: Proof of Concept 2027",
@@ -462,7 +462,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "UKRI translation: MRC proof of concept: stage one",
@@ -474,7 +474,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Experimental medicine stage one",
@@ -486,7 +486,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Small molecule high throughput screen using AstraZeneca facilities",
@@ -498,7 +498,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £270,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Collaborate with researchers in Brazil",
@@ -510,7 +510,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Collaborate with researchers in Luxembourg",
@@ -522,7 +522,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Collaborate with researchers in Norway",
@@ -534,7 +534,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Collaborate with the functional genomics screening laboratory",
@@ -546,7 +546,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Daphne Jackson Trust fellowship",
@@ -558,7 +558,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Isambard-AI and Zenith AIRR supercomputers: Gateway route",
@@ -570,7 +570,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Isambard-AI and Zenith AIRR supercomputers: Rapid Access route",
@@ -582,7 +582,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "MRC: new investigator research grant: applicant-led",
@@ -594,7 +594,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "MRC: partnership grant: applicant-led",
@@ -606,7 +606,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "MRC: research grant: applicant-led",
@@ -618,7 +618,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "hidden": [
@@ -632,7 +632,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "£20,000,000 total fund",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Capacity building: clinical research training fellowship",
@@ -644,7 +644,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Early independence: clinician scientist fellowship",
@@ -656,7 +656,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Professional doctorate: clinical research training fellowship",
@@ -668,7 +668,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Wearables and observables: Understanding home learning environment",
@@ -680,7 +680,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "£3,570,000 total fund",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Invite only: Chemical, biological, radiological and nuclear (CBRN) medical countermeasures R&D",
@@ -692,7 +692,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Sector transition: UKRI policy fellowships 2027",
@@ -704,7 +704,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Experimental medicine: invited stage two application",
@@ -716,7 +716,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Expression of interest: Gambling data observatory pathfinder sandpit",
@@ -728,7 +728,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £4,000,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "UKRI R&D Missions Accelerator Programme: improving justice pathways for victim survivors of VAWG",
@@ -740,7 +740,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £3,600,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Pre-announcement: improving multimodal stratification of brain disorders",
@@ -752,7 +752,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £435,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "UKRI Translation: MRC Impact Acceleration Awards",
@@ -764,7 +764,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Doctoral focal award: UKRI venture doctorates: full stage",
@@ -776,7 +776,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "£25,000,000 total fund",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "UK–Japan Collaboration: Engineering Biology for precision CNS therapeutics",
@@ -788,7 +788,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Experimental medicine to define mechanisms of gambling disorder: stage one",
@@ -800,7 +800,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £3,000,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "UK Korea collaboration: Engineering biology for precision therapeutic delivery to the brain",
@@ -812,7 +812,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Gambling harms research and innovation partnerships: phase two",
@@ -824,7 +824,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £5,000,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Researching ME/CFS: priority area",
@@ -836,7 +836,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Using the ‘Our Future Health’ data resource for research",
@@ -848,14 +848,14 @@
      "later": false,
      "cutoffs": false,
      "amount": "£1,000,000 total fund",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ]
   },
   "bbsrc": {
    "state": "ok",
    "message": "126 listings read",
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "found": [
     {
      "call": "Expression of interest: Gambling data observatory pathfinder sandpit",
@@ -867,7 +867,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £4,000,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Doctoral focal award: UKRI venture doctorates: full stage",
@@ -879,7 +879,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "£25,000,000 total fund",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "UKRI R&D Missions Accelerator Programme: improving justice pathways for victim survivors of VAWG",
@@ -891,7 +891,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £3,600,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Pre-announcement: UKRI Translation: Proof of Concept 2027",
@@ -903,7 +903,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Sector transition: UKRI policy fellowships 2027",
@@ -915,7 +915,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Wearables and observables: Understanding home learning environment",
@@ -927,7 +927,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "£3,570,000 total fund",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "2026 to 2027 strategic Longer and Larger (sLoLa): full stage",
@@ -939,7 +939,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "International Travel Award Scheme for the Biological Sciences",
@@ -951,7 +951,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £3,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Advancing solutions for critical mineral production and recycling",
@@ -963,7 +963,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £305,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Mid-range equipment for biosciences research: ALERT 2026",
@@ -975,7 +975,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "£13,000,000 total fund",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Experimental medicine to define mechanisms of gambling disorder: stage one",
@@ -987,7 +987,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £3,000,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "BBSRC Brazil pump-priming award (FAPPA)",
@@ -999,7 +999,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £35,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Connecting Culture Fund",
@@ -1011,7 +1011,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "£309,000 total fund",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Daphne Jackson Trust fellowship",
@@ -1023,7 +1023,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "BBSRC standard research grant: applicant-led mode",
@@ -1035,7 +1035,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £2,000,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "BBSRC new investigator award: applicant-led mode",
@@ -1047,7 +1047,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £2,000,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Isambard-AI and Zenith AIRR supercomputers: Gateway route",
@@ -1059,7 +1059,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Isambard-AI and Zenith AIRR supercomputers: Rapid Access route",
@@ -1071,7 +1071,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Collaborate with researchers in Luxembourg",
@@ -1083,7 +1083,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Collaborate with researchers in Brazil",
@@ -1095,7 +1095,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "UKRI-SBE lead agency opportunity",
@@ -1107,7 +1107,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £1,000,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Knowledge Transfer Partnership",
@@ -1119,7 +1119,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "calls": [
@@ -1133,7 +1133,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "£13,000,000 total fund",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "2026 to 2027 strategic Longer and Larger (sLoLa): full stage",
@@ -1145,7 +1145,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Pre-announcement: UKRI Translation: Proof of Concept 2027",
@@ -1157,7 +1157,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "BBSRC Brazil pump-priming award (FAPPA)",
@@ -1169,7 +1169,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £35,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "BBSRC new investigator award: applicant-led mode",
@@ -1181,7 +1181,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £2,000,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "BBSRC standard research grant: applicant-led mode",
@@ -1193,7 +1193,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £2,000,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Collaborate with researchers in Brazil",
@@ -1205,7 +1205,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Collaborate with researchers in Luxembourg",
@@ -1217,7 +1217,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Daphne Jackson Trust fellowship",
@@ -1229,7 +1229,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "International Travel Award Scheme for the Biological Sciences",
@@ -1241,7 +1241,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £3,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Isambard-AI and Zenith AIRR supercomputers: Gateway route",
@@ -1253,7 +1253,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Isambard-AI and Zenith AIRR supercomputers: Rapid Access route",
@@ -1265,7 +1265,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "hidden": [
@@ -1279,7 +1279,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £305,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Wearables and observables: Understanding home learning environment",
@@ -1291,7 +1291,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "£3,570,000 total fund",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Sector transition: UKRI policy fellowships 2027",
@@ -1303,7 +1303,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Expression of interest: Gambling data observatory pathfinder sandpit",
@@ -1315,7 +1315,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £4,000,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "UKRI R&D Missions Accelerator Programme: improving justice pathways for victim survivors of VAWG",
@@ -1327,7 +1327,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £3,600,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Doctoral focal award: UKRI venture doctorates: full stage",
@@ -1339,7 +1339,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "£25,000,000 total fund",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Experimental medicine to define mechanisms of gambling disorder: stage one",
@@ -1351,7 +1351,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £3,000,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Connecting Culture Fund",
@@ -1363,7 +1363,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "£309,000 total fund",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Knowledge Transfer Partnership",
@@ -1375,7 +1375,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "UKRI-SBE lead agency opportunity",
@@ -1387,14 +1387,14 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £1,000,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ]
   },
   "moorfields": {
    "state": "ok",
    "message": "40 pages read, 15 not available",
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "found": [
     {
      "call": "Changing policy and practice award",
@@ -1406,7 +1406,7 @@
      "later": true,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Springboard Awards",
@@ -1418,7 +1418,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £180,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Conference Grants",
@@ -1430,7 +1430,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "calls": [
@@ -1444,7 +1444,7 @@
      "later": true,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Springboard Awards",
@@ -1456,7 +1456,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £180,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Conference Grants",
@@ -1468,7 +1468,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "hidden": []
@@ -1476,7 +1476,7 @@
   "fight-for-sight": {
    "state": "ok",
    "message": "26 pages read, 3 not available",
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "found": [
     {
      "call": "Small Grants",
@@ -1488,7 +1488,7 @@
      "later": false,
      "cutoffs": true,
      "amount": "Up to £15,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "calls": [
@@ -1502,7 +1502,7 @@
      "later": false,
      "cutoffs": true,
      "amount": "Up to £15,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "hidden": []
@@ -1510,7 +1510,7 @@
   "gosh": {
    "state": "ok",
    "message": "39 pages read, 7 not available",
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "found": [
     {
      "call": "Research funding schemes",
@@ -1522,7 +1522,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £10 million",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "calls": [
@@ -1536,7 +1536,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £10 million",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "hidden": []
@@ -1552,7 +1552,7 @@
   "rosetrees": {
    "state": "ok",
    "message": "23 pages read, 0 not available",
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "found": [
     {
      "call": "Rosetrees NEXT Award: 2027",
@@ -1564,7 +1564,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Rosetrees Major Project Awards",
@@ -1576,7 +1576,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £250,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Rosetrees Seedcorn Awards",
@@ -1588,7 +1588,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £20,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "calls": [
@@ -1602,7 +1602,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £250,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Rosetrees NEXT Award: 2027",
@@ -1614,7 +1614,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Rosetrees Seedcorn Awards",
@@ -1626,7 +1626,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £20,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "hidden": []
@@ -1642,7 +1642,7 @@
   "parkinsons": {
    "state": "ok",
    "message": "40 pages read, 6 not available",
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "found": [
     {
      "call": "Project grants",
@@ -1654,7 +1654,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £400,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Grants for non-drug approaches",
@@ -1666,7 +1666,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £200,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Drug accelerator awards",
@@ -1678,7 +1678,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "calls": [
@@ -1692,7 +1692,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £400,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Drug accelerator awards",
@@ -1704,7 +1704,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Grants for non-drug approaches",
@@ -1716,7 +1716,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £200,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "hidden": []
@@ -1724,7 +1724,7 @@
   "alzheimers": {
    "state": "ok",
    "message": "40 pages read, 1 not available",
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "found": [
     {
      "call": "Strategic funding call: Accelerating Translation in Non-Alzheimer's dementia",
@@ -1736,7 +1736,7 @@
      "later": true,
      "cutoffs": false,
      "amount": "Up to £2million",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "calls": [
@@ -1750,7 +1750,7 @@
      "later": true,
      "cutoffs": false,
      "amount": "Up to £2million",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "hidden": []
@@ -1758,7 +1758,7 @@
   "rbhh": {
    "state": "ok",
    "message": "8 pages read, 14 not available",
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "found": [
     {
      "call": "Research Fund Seed Grants",
@@ -1770,7 +1770,7 @@
      "later": true,
      "cutoffs": false,
      "amount": "Up to £40,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "calls": [
@@ -1784,7 +1784,7 @@
      "later": true,
      "cutoffs": false,
      "amount": "Up to £40,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "hidden": []
@@ -1792,7 +1792,7 @@
   "wellcome": {
    "state": "ok",
    "message": "80 pages read, 0 not available",
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "found": [
     {
      "call": "Wellcome Early-Career Awards",
@@ -1804,7 +1804,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £400,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Wellcome Career Development Awards",
@@ -1816,7 +1816,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Wellcome Discovery Awards",
@@ -1828,7 +1828,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Stages of application Show",
@@ -1840,7 +1840,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "calls": [
@@ -1854,7 +1854,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Wellcome Career Development Awards",
@@ -1866,7 +1866,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Wellcome Discovery Awards",
@@ -1878,7 +1878,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Wellcome Early-Career Awards",
@@ -1890,7 +1890,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £400,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "hidden": []
@@ -1898,7 +1898,7 @@
   "retina-uk": {
    "state": "none",
    "message": "37 pages read, 3 not available",
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "found": [],
    "calls": [],
    "hidden": []
@@ -1906,7 +1906,7 @@
   "macular-society": {
    "state": "ok",
    "message": "40 pages read, 0 not available",
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "found": [
     {
      "call": "Travel grants",
@@ -1918,7 +1918,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £2,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "calls": [
@@ -1932,7 +1932,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to £2,000",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "hidden": []
@@ -1940,7 +1940,7 @@
   "erc": {
    "state": "ok",
    "message": "40 pages read, 2 not available",
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "found": [
     {
      "call": "Advanced Grant",
@@ -1952,7 +1952,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to € 2.5 million",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Proof of Concept",
@@ -1964,7 +1964,7 @@
      "later": false,
      "cutoffs": true,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Consolidator Grant",
@@ -1976,7 +1976,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to €2 million",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Synergy Grant",
@@ -1988,7 +1988,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to € 10 million",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "calls": [
@@ -2002,7 +2002,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to €2 million",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Synergy Grant",
@@ -2014,7 +2014,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to € 10 million",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Advanced Grant",
@@ -2026,7 +2026,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "Up to € 2.5 million",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     },
     {
      "call": "Proof of Concept",
@@ -2038,7 +2038,7 @@
      "later": false,
      "cutoffs": true,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "hidden": []
@@ -2053,8 +2053,8 @@
   },
   "royal-society": {
    "state": "ok",
-   "message": "40 pages read, 14 not available",
-   "last_ok": "2026-12-30",
+   "message": "13 pages read, 74 not available",
+   "last_ok": "2026-12-31",
    "found": [
     {
      "call": "Royal Society Wolfson Fellowship",
@@ -2066,7 +2066,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "calls": [
@@ -2080,7 +2080,7 @@
      "later": false,
      "cutoffs": false,
      "amount": "",
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "hidden": []
@@ -2088,7 +2088,7 @@
   "asthma-lung-uk": {
    "state": "none",
    "message": "34 pages read, 3 not available",
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "found": [],
    "calls": [
     {
@@ -2100,7 +2100,7 @@
      "manual": true,
      "rolling": false,
      "several": false,
-     "seen": "2026-12-30"
+     "seen": "2026-12-31"
     }
    ],
    "hidden": []
